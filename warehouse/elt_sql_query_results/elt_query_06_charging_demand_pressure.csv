@@ -1,0 +1,4 @@
+charging_demand_pressure,total_vehicle_records,avg_vehicle_count_by_zip,avg_total_chargers,avg_vehicles_per_charger
+Low Pressure Area,240077,1927.78,2128.41,2.33
+Medium Pressure Area,27430,2657.37,186.32,18.95
+Charging Gap Area,18315,559.61,0.0,559.61

@@ -1,0 +1,9 @@
+view_name,output_path,rows,columns,status
+vw_dashboard_kpi,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_kpi.csv,1,7,success
+vw_dashboard_ev_trend_by_year,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_ev_trend_by_year.csv,12,2,success
+vw_dashboard_ev_type_distribution,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_ev_type_distribution.csv,2,3,success
+vw_dashboard_top_make,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_top_make.csv,48,3,success
+vw_dashboard_top_city,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_top_city.csv,1004,5,success
+vw_dashboard_charging_infrastructure,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_charging_infrastructure.csv,4,5,success
+vw_dashboard_zip_charging_gap,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_zip_charging_gap.csv,1480,8,success
+vw_dashboard_county_bev_ratio,/content/bigdata_final_project/dashboard/dashboard_datasets/vw_dashboard_county_bev_ratio.csv,255,5,success

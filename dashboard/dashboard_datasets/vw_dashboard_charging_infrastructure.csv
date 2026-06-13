@@ -1,0 +1,5 @@
+charging_infrastructure_level,total_vehicle_records,avg_station_count,avg_total_chargers,avg_vehicles_per_charger
+Very High Infrastructure,246769,645.89,1507.4,4.38
+No Charger,18305,0.0,0.0,559.91
+High Infrastructure,12933,31.95,77.61,11.2
+Medium Infrastructure,7815,29.22,39.04,31.03

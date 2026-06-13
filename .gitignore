@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment / credentials
+.env
+*.env
+.env.local
+.env.*
+secrets.*
+credentials.*
+token.*
+api_key.*
+
+# Large raw data
+raw/
+datalake/
+*.zip
+*.rar
+*.7z
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Colab temporary
+sample_data/

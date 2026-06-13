@@ -1,0 +1,1481 @@
+postal_code,city,county,total_vehicles_by_zip,station_count,total_chargers,vehicles_per_charger,charging_infrastructure_level
+98031,Kent,King,1673,0,0,1673.0,No Charger
+98031,Renton,King,1673,0,0,1673.0,No Charger
+98023,Federal Way,King,1451,0,0,1451.0,No Charger
+98019,Carnation,King,986,0,0,986.0,No Charger
+98019,Duvall,King,986,0,0,986.0,No Charger
+98506,Lacey,Thurston,795,0,0,795.0,No Charger
+98506,Olympia,Thurston,795,0,0,795.0,No Charger
+98248,Ferndale,Whatcom,674,0,0,674.0,No Charger
+98498,Lakewood,Pierce,662,0,0,662.0,No Charger
+98010,Black Diamond,King,606,0,0,606.0,No Charger
+98010,Maple Valley,King,606,0,0,606.0,No Charger
+98597,Yelm,Thurston,539,0,0,539.0,No Charger
+98445,Tacoma,Pierce,525,0,0,525.0,No Charger
+98467,University Place,Pierce,522,0,0,522.0,No Charger
+98039,Medina,King,462,0,0,462.0,No Charger
+98606,Brush Prairie,Clark,449,0,0,449.0,No Charger
+98329,Gig Harbor,Kitsap,383,0,0,383.0,No Charger
+98329,Gig Harbor,Pierce,383,0,0,383.0,No Charger
+98329,Port Orchard,Kitsap,383,0,0,383.0,No Charger
+98236,Clinton,Island,367,0,0,367.0,No Charger
+98333,Fox Island,Pierce,321,0,0,321.0,No Charger
+98629,La Center,Clark,318,0,0,318.0,No Charger
+98360,Orting,Pierce,274,0,0,274.0,No Charger
+98446,Parkland,Pierce,236,0,0,236.0,No Charger
+98446,Tacoma,Pierce,236,0,0,236.0,No Charger
+98328,Eatonville,Pierce,233,0,0,233.0,No Charger
+98580,Roy,Pierce,220,0,0,220.0,No Charger
+98359,Olalla,Kitsap,176,0,0,176.0,No Charger
+98359,Port Orchard,Kitsap,176,0,0,176.0,No Charger
+98354,Milton,King,175,0,0,175.0,No Charger
+98354,Milton,Pierce,175,0,0,175.0,No Charger
+98439,Lakewood,Pierce,165,0,0,165.0,No Charger
+98439,McChord AFB,Pierce,165,0,0,165.0,No Charger
+98051,Maple Valley,King,162,0,0,162.0,No Charger
+98051,Ravensdale,King,162,0,0,162.0,No Charger
+98380,Bremerton,Kitsap,155,0,0,155.0,No Charger
+98380,Seabeck,Kitsap,155,0,0,155.0,No Charger
+98349,Lakebay,Pierce,146,0,0,146.0,No Charger
+98251,Gold Bar,King,143,0,0,143.0,No Charger
+98251,Gold Bar,Snohomish,143,0,0,143.0,No Charger
+98524,Allyn,Mason,139,0,0,139.0,No Charger
+98611,Castle Rock,Cowlitz,139,0,0,139.0,No Charger
+98823,Ephrata,Douglas,133,0,0,133.0,No Charger
+98823,Ephrata,Grant,133,0,0,133.0,No Charger
+98047,Pacific,King,129,0,0,129.0,No Charger
+98047,Pacific,Pierce,129,0,0,129.0,No Charger
+99350,Alderdale,Klickitat,124,0,0,124.0,No Charger
+99350,Bnco,Benton,124,0,0,124.0,No Charger
+99350,Pros,Benton,124,0,0,124.0,No Charger
+99350,Prosser,Benton,124,0,0,124.0,No Charger
+99350,Prosser,Klickitat,124,0,0,124.0,No Charger
+99350,Prosser,Yakima,124,0,0,124.0,No Charger
+98340,Hansville,Kitsap,123,0,0,123.0,No Charger
+98596,Winlock,Lewis,119,0,0,119.0,No Charger
+98815,Cashmere,Chelan,119,0,0,119.0,No Charger
+98546,Grapeview,Mason,114,0,0,114.0,No Charger
+98077,Snohomish,Snohomish,105,0,0,105.0,No Charger
+98077,Woodinville,King,105,0,0,105.0,No Charger
+98077,Woodinville,Snohomish,105,0,0,105.0,No Charger
+98443,Tacoma,Pierce,104,0,0,104.0,No Charger
+98675,Yacolt,Clark,103,0,0,103.0,No Charger
+98576,Rainier,Thurston,98,0,0,98.0,No Charger
+98550,Hoquiam,Grays Harbor,91,0,0,91.0,No Charger
+98244,Deming,Whatcom,80,0,0,80.0,No Charger
+98244,Glacier,Whatcom,80,0,0,80.0,No Charger
+98843,Orondo,Douglas,80,0,0,80.0,No Charger
+98303,Anderson Island,Pierce,79,0,0,79.0,No Charger
+98577,Frances,Pacific,78,0,0,78.0,No Charger
+98577,Lebam,Pacific,78,0,0,78.0,No Charger
+98577,Menlo,Pacific,78,0,0,78.0,No Charger
+98577,Raymond,Pacific,78,0,0,78.0,No Charger
+98577,Smith Creek,Pacific,78,0,0,78.0,No Charger
+98577,South Bend,Pacific,78,0,0,78.0,No Charger
+98577,Willapa,Pacific,78,0,0,78.0,No Charger
+99003,Chattaroy,Spokane,78,0,0,78.0,No Charger
+99003,Colbert,Spokane,78,0,0,78.0,No Charger
+99003,Deer Park,Spokane,78,0,0,78.0,No Charger
+98548,Hoodsport,Mason,76,0,0,76.0,No Charger
+98342,Indianola,Kitsap,75,0,0,75.0,No Charger
+98557,McCleary,Grays Harbor,73,0,0,73.0,No Charger
+98557,McCleary,Mason,73,0,0,73.0,No Charger
+98557,Mccleary,Grays Harbor,73,0,0,73.0,No Charger
+98940,Ronald,Kittitas,70,0,0,70.0,No Charger
+98940,Roslyn,Kittitas,70,0,0,70.0,No Charger
+98936,Moxee,Yakima,68,0,0,68.0,No Charger
+98570,Onalaska,Lewis,67,0,0,67.0,No Charger
+98591,Toledo,Lewis,67,0,0,67.0,No Charger
+99025,Newman Lake,Spokane,66,0,0,66.0,No Charger
+98376,Quilcene,Jefferson,63,0,0,63.0,No Charger
+98262,Lummi Island,Whatcom,62,0,0,62.0,No Charger
+98588,Tahuya,Mason,52,0,0,52.0,No Charger
+98635,Appleton,Klickitat,50,0,0,50.0,No Charger
+98635,Dallesport,Klickitat,50,0,0,50.0,No Charger
+98635,High Prairie,Klickitat,50,0,0,50.0,No Charger
+98635,Klickitat,Klickitat,50,0,0,50.0,No Charger
+98635,Lyle,Klickitat,50,0,0,50.0,No Charger
+98635,Murdock,Klickitat,50,0,0,50.0,No Charger
+98635,White Salmon,Klickitat,50,0,0,50.0,No Charger
+99009,Chattaroy,Spokane,50,0,0,50.0,No Charger
+99009,Elk,Pend Oreille,50,0,0,50.0,No Charger
+99009,Elk,Spokane,50,0,0,50.0,No Charger
+99349,Mattawa,Grant,47,0,0,47.0,No Charger
+98296,Snohomish,Snohomish,1847,30,40,46.18,Medium Infrastructure
+98394,Vaughn,Pierce,45,0,0,45.0,No Charger
+99357,Royal City,Grant,45,0,0,45.0,No Charger
+98651,Underwood,Skamania,44,0,0,44.0,No Charger
+98240,Custer,Whatcom,43,0,0,43.0,No Charger
+98568,Oakville,Grays Harbor,43,0,0,43.0,No Charger
+98568,Oakville,Thurston,43,0,0,43.0,No Charger
+98601,Amboy,Clark,43,0,0,43.0,No Charger
+98601,Amboy,Cowlitz,43,0,0,43.0,No Charger
+98828,Malaga,Chelan,43,0,0,43.0,No Charger
+98650,Trout Lake,Klickitat,41,0,0,41.0,No Charger
+98275,Mukilteo,Snohomish,1226,24,30,40.87,Medium Infrastructure
+98320,Brinnon,Jefferson,37,0,0,37.0,No Charger
+98645,Silver Lake,Cowlitz,37,0,0,37.0,No Charger
+98645,Silverlake,Cowlitz,37,0,0,37.0,No Charger
+98812,Brewster,Okanogan,35,0,0,35.0,No Charger
+98812,Bridgeport Bar,Douglas,35,0,0,35.0,No Charger
+98812,Malott,Okanogan,35,0,0,35.0,No Charger
+98812,Mansfield,Douglas,35,0,0,35.0,No Charger
+98177,Seattle,King,1694,36,49,34.57,Medium Infrastructure
+98177,Shoreline,King,1694,36,49,34.57,Medium Infrastructure
+98177,Shoreline,Snohomish,1694,36,49,34.57,Medium Infrastructure
+98941,Roslyn,Kittitas,34,0,0,34.0,No Charger
+99036,Spokane,Spokane,33,0,0,33.0,No Charger
+99036,Valleyford,Spokane,33,0,0,33.0,No Charger
+98351,Longbranch,Pierce,32,0,0,32.0,No Charger
+98610,Carson,Skamania,32,0,0,32.0,No Charger
+98925,Easton,Kittitas,32,0,0,32.0,No Charger
+98295,Sumas,Whatcom,31,0,0,31.0,No Charger
+99111,Colfax,Whitman,31,0,0,31.0,No Charger
+98537,Cosmopolis,Grays Harbor,29,0,0,29.0,No Charger
+98847,Leavenworth,Chelan,29,0,0,29.0,No Charger
+98847,Peshastin,Chelan,29,0,0,29.0,No Charger
+99148,Loon Lake,Stevens,28,0,0,28.0,No Charger
+98158,Seatac,King,27,0,0,27.0,No Charger
+98603,Ariel,Cowlitz,27,0,0,27.0,No Charger
+98178,Renton,King,994,27,37,26.86,Medium Infrastructure
+98178,Seattle,King,994,27,37,26.86,Medium Infrastructure
+98178,Tukwila,King,994,27,37,26.86,Medium Infrastructure
+98638,Naselle,Pacific,26,0,0,26.0,No Charger
+98638,Naselle,Wahkiakum,26,0,0,26.0,No Charger
+98857,Lind,Adams,26,0,0,26.0,No Charger
+98857,Warden,Grant,26,0,0,26.0,No Charger
+98850,Rock Island,Douglas,25,0,0,25.0,No Charger
+98038,Kent,King,2436,28,99,24.61,High Infrastructure
+98038,Maple Valley,King,2436,28,99,24.61,High Infrastructure
+98038,Ravensdale,King,2436,28,99,24.61,High Infrastructure
+98038,Renton,King,2436,28,99,24.61,High Infrastructure
+98947,Tieton,Yakima,23,0,0,23.0,No Charger
+98323,Carbonado,Pierce,22,0,0,22.0,No Charger
+98624,Ilwaco,Pacific,22,0,0,22.0,No Charger
+98059,Issaquah,King,2988,48,142,21.04,Very High Infrastructure
+98059,Maple Valley,King,2988,48,142,21.04,Very High Infrastructure
+98059,Newcastle,King,2988,48,142,21.04,Very High Infrastructure
+98059,Renton,King,2988,48,142,21.04,Very High Infrastructure
+98639,North Bonneville,Skamania,21,0,0,21.0,No Charger
+98126,Seattle,King,1194,35,59,20.24,High Infrastructure
+98286,Shaw Island,San Juan,20,0,0,20.0,No Charger
+98547,Grayland,Grays Harbor,20,0,0,20.0,No Charger
+98547,Grayland,Pacific,20,0,0,20.0,No Charger
+98547,North Cove,Pacific,20,0,0,20.0,No Charger
+98555,Lilliwaup,Mason,20,0,0,20.0,No Charger
+98338,Graham,Pierce,648,27,33,19.64,Medium Infrastructure
+99402,Asotin,Asotin,18,0,0,18.0,No Charger
+98012,Bothell,Snohomish,5481,151,322,17.02,Very High Infrastructure
+98012,Everett,Snohomish,5481,151,322,17.02,Very High Infrastructure
+98012,Mill Creek,Snohomish,5481,151,322,17.02,Very High Infrastructure
+99343,Mesa,Franklin,17,0,0,17.0,No Charger
+99360,Touchet,Walla Walla,17,0,0,17.0,No Charger
+98117,Seattle,King,2670,91,160,16.69,Very High Infrastructure
+98542,Chehalis,Lewis,16,0,0,16.0,No Charger
+98542,Ethel,Lewis,16,0,0,16.0,No Charger
+98935,Mabton,Yakima,16,0,0,16.0,No Charger
+99181,Valley,Stevens,16,0,0,16.0,No Charger
+98006,Bellevue,King,4455,120,285,15.63,Very High Infrastructure
+98006,Issaquah,King,4455,120,285,15.63,Very High Infrastructure
+98006,Newcastle,King,4455,120,285,15.63,Very High Infrastructure
+98682,Vancouver,Clark,1915,50,124,15.44,Very High Infrastructure
+98585,Silver Creek,Lewis,15,0,0,15.0,No Charger
+98617,Dallesport,Klickitat,15,0,0,15.0,No Charger
+98617,Murdock,Klickitat,15,0,0,15.0,No Charger
+98932,Granger,Yakima,15,0,0,15.0,No Charger
+98932,Zillah,Yakima,15,0,0,15.0,No Charger
+98028,Bothell,King,1598,57,114,14.02,Very High Infrastructure
+98028,Kenmore,King,1598,57,114,14.02,Very High Infrastructure
+98649,Toutle,Cowlitz,14,0,0,14.0,No Charger
+99023,Greenacres,Spokane,14,0,0,14.0,No Charger
+99023,Mica,Spokane,14,0,0,14.0,No Charger
+99023,Valleyford,Spokane,14,0,0,14.0,No Charger
+99133,Grand Coulee,Douglas,14,0,0,14.0,No Charger
+99133,Grand Coulee,Grant,14,0,0,14.0,No Charger
+99133,Grand Coulee,Lincoln,14,0,0,14.0,No Charger
+98367,Port Orchard,Kitsap,1136,37,82,13.85,High Infrastructure
+98053,Carnation,King,2600,65,191,13.61,Very High Infrastructure
+98053,Redmond,King,2600,65,191,13.61,Very High Infrastructure
+98053,Sammamish,King,2600,65,191,13.61,Very High Infrastructure
+98053,Woodinville,King,2600,65,191,13.61,Very High Infrastructure
+98035,Kent,King,13,0,0,13.0,No Charger
+98276,Nooksack,Whatcom,13,0,0,13.0,No Charger
+98593,Vader,Lewis,13,0,0,13.0,No Charger
+98858,Waterville,Douglas,13,0,0,13.0,No Charger
+98938,Outlook,Yakima,13,0,0,13.0,No Charger
+99110,Clayton,Spokane,13,0,0,13.0,No Charger
+99110,Clayton,Stevens,13,0,0,13.0,No Charger
+98199,Seattle,King,1737,62,139,12.5,Very High Infrastructure
+98024,Fall City,King,410,26,33,12.42,Medium Infrastructure
+98024,Preston,King,410,26,33,12.42,Medium Infrastructure
+98024,Snoqualmie,King,410,26,33,12.42,Medium Infrastructure
+98292,Stanwood,Skagit,736,25,60,12.27,High Infrastructure
+98292,Stanwood,Snohomish,736,25,60,12.27,High Infrastructure
+98220,Acme,Whatcom,12,0,0,12.0,No Charger
+98533,Cinebar,Lewis,12,0,0,12.0,No Charger
+99029,Reardan,Lincoln,12,0,0,12.0,No Charger
+99029,Reardan,Spokane,12,0,0,12.0,No Charger
+98074,Redmond,King,3720,113,311,11.96,Very High Infrastructure
+98074,Sammamish,King,3720,113,311,11.96,Very High Infrastructure
+98115,Seattle,King,3995,190,346,11.55,Very High Infrastructure
+98946,Thorp,Kittitas,11,0,0,11.0,No Charger
+98280,Orcas,San Juan,10,0,0,10.0,No Charger
+98438,Joint Base Lewis Mcchord,Pierce,10,0,0,10.0,No Charger
+98538,Curtis,Lewis,10,0,0,10.0,No Charger
+98814,Carlton,Okanogan,10,0,0,10.0,No Charger
+98814,Twisp,Okanogan,10,0,0,10.0,No Charger
+99126,Evans,Stevens,10,0,0,10.0,No Charger
+98208,Everett,Snohomish,2015,88,205,9.83,Very High Infrastructure
+98092,Auburn,King,1717,68,175,9.81,Very High Infrastructure
+98092,Auburn,Pierce,1717,68,175,9.81,Very High Infrastructure
+98092,Black Diamond,King,1717,68,175,9.81,Very High Infrastructure
+98092,Kent,King,1717,68,175,9.81,Very High Infrastructure
+98391,Bonney Lake,Pierce,2405,185,254,9.47,Very High Infrastructure
+98391,Lake Tapps,Pierce,2405,185,254,9.47,Very High Infrastructure
+98087,Lynnwood,Snohomish,1881,91,205,9.18,Very High Infrastructure
+98087,Martha Lake,Snohomish,1881,91,205,9.18,Very High Infrastructure
+98387,Spanaway,Pierce,760,32,84,9.05,High Infrastructure
+98224,Baring,King,9,0,0,9.0,No Charger
+98224,Skykomish,King,9,0,0,9.0,No Charger
+99101,Addy,Stevens,9,0,0,9.0,No Charger
+99330,Eltopia,Franklin,9,0,0,9.0,No Charger
+98014,Carnation,King,534,26,62,8.61,High Infrastructure
+98014,Duvall,King,534,26,62,8.61,High Infrastructure
+98014,Redmond,King,534,26,62,8.61,High Infrastructure
+98040,Mercer Island,King,3241,137,377,8.6,Very High Infrastructure
+98112,Seattle,King,2018,184,237,8.51,Very High Infrastructure
+98274,Mount Vernon,Skagit,541,22,64,8.45,High Infrastructure
+98042,Auburn,King,2288,98,275,8.32,Very High Infrastructure
+98042,Black Diamond,King,2288,98,275,8.32,Very High Infrastructure
+98042,Covington,King,2288,98,275,8.32,Very High Infrastructure
+98042,Kent,King,2288,98,275,8.32,Very High Infrastructure
+98042,Renton,King,2288,98,275,8.32,Very High Infrastructure
+98565,Napavine,Lewis,8,0,0,8.0,No Charger
+98634,Long Beach,Pacific,8,0,0,8.0,No Charger
+98647,Skamokawa,Wahkiakum,8,0,0,8.0,No Charger
+99008,Cheney,Spokane,8,0,0,8.0,No Charger
+99008,Edwall,Lincoln,8,0,0,8.0,No Charger
+99008,Edwall,Spokane,8,0,0,8.0,No Charger
+99113,Colton,Whitman,8,0,0,8.0,No Charger
+99113,Uniontown,Whitman,8,0,0,8.0,No Charger
+99158,Oakesdale,Whitman,8,0,0,8.0,No Charger
+99159,Odessa,Lincoln,8,0,0,8.0,No Charger
+99167,Rice,Stevens,8,0,0,8.0,No Charger
+99341,Lind,Adams,8,0,0,8.0,No Charger
+98075,Issaquah,King,3180,164,404,7.87,Very High Infrastructure
+98075,Sammamish,King,3180,164,404,7.87,Very High Infrastructure
+98030,Kent,King,982,70,127,7.73,Very High Infrastructure
+98166,Burien,King,948,61,130,7.29,Very High Infrastructure
+98166,Normandy Park,King,948,61,130,7.29,Very High Infrastructure
+98166,Seattle,King,948,61,130,7.29,Very High Infrastructure
+98058,Kent,King,1989,121,276,7.21,Very High Infrastructure
+98058,Maple Valley,King,1989,121,276,7.21,Very High Infrastructure
+98058,Renton,King,1989,121,276,7.21,Very High Infrastructure
+98021,Bothell,Snohomish,3095,169,441,7.02,Very High Infrastructure
+48092,Warren,Macomb,7,0,0,7.0,No Charger
+98381,Sekiu,Clallam,7,0,0,7.0,No Charger
+98614,Chinook,Pacific,7,0,0,7.0,No Charger
+98621,Grays River,Wahkiakum,7,0,0,7.0,No Charger
+98845,Palisades,Douglas,7,0,0,7.0,No Charger
+98923,Cowiche,Yakima,7,0,0,7.0,No Charger
+98934,Kittitas,Kittitas,7,0,0,7.0,No Charger
+98943,South Cle Elum,Kittitas,7,0,0,7.0,No Charger
+99123,Electric City,Grant,7,0,0,7.0,No Charger
+99185,Wilbur,Lincoln,7,0,0,7.0,No Charger
+99347,Pomeroy,Garfield,7,0,0,7.0,No Charger
+98404,Tacoma,Pierce,505,56,73,6.92,High Infrastructure
+98422,Tacoma,Pierce,900,62,130,6.92,Very High Infrastructure
+98685,Vancouver,Clark,1278,91,199,6.42,Very High Infrastructure
+98388,Steilacoom,Pierce,249,27,39,6.38,Medium Infrastructure
+98311,Bremerton,Kitsap,656,31,103,6.37,Very High Infrastructure
+98311,Silverdale,Kitsap,656,31,103,6.37,Very High Infrastructure
+99353,West Richland,Benton,464,22,76,6.11,High Infrastructure
+99353,Wrch,Benton,464,22,76,6.11,High Infrastructure
+98344,Kapowsin,Pierce,6,0,0,6.0,No Charger
+98817,Chelan Falls,Chelan,6,0,0,6.0,No Charger
+98832,Marlin,Grant,6,0,0,6.0,No Charger
+98136,Seattle,King,1136,100,190,5.98,Very High Infrastructure
+98270,Marysville,Snohomish,1758,138,296,5.94,Very High Infrastructure
+99005,Chattaroy,Spokane,231,30,41,5.63,Medium Infrastructure
+99005,Colbert,Spokane,231,30,41,5.63,Medium Infrastructure
+99005,Deer Park,Spokane,231,30,41,5.63,Medium Infrastructure
+99005,Mead,Spokane,231,30,41,5.63,Medium Infrastructure
+99005,Spokane,Spokane,231,30,41,5.63,Medium Infrastructure
+98155,Lake Forest Park,King,1945,130,351,5.54,Very High Infrastructure
+98155,Seattle,King,1945,130,351,5.54,Very High Infrastructure
+98155,Shoreline,King,1945,130,351,5.54,Very High Infrastructure
+98272,Monroe,Snohomish,1347,98,250,5.39,Very High Infrastructure
+98321,Buckley,Pierce,468,26,87,5.38,High Infrastructure
+98607,Camas,Clark,2533,317,483,5.24,Very High Infrastructure
+98528,Belfair,Kitsap,267,23,53,5.04,High Infrastructure
+98528,Belfair,Mason,267,23,53,5.04,High Infrastructure
+98050,Preston,King,5,0,0,5.0,No Charger
+98206,Everett,Snohomish,5,0,0,5.0,No Charger
+98297,Waldron,San Juan,5,0,0,5.0,No Charger
+98396,Wilkeson,Pierce,5,0,0,5.0,No Charger
+98572,Pe Ell,Lewis,5,0,0,5.0,No Charger
+98587,Taholah,Grays Harbor,5,0,0,5.0,No Charger
+98830,Mansfield,Douglas,5,0,0,5.0,No Charger
+98933,Harrah,Yakima,5,0,0,5.0,No Charger
+99030,Rockford,Spokane,5,0,0,5.0,No Charger
+99030,Valleyford,Spokane,5,0,0,5.0,No Charger
+99173,Springdale,Stevens,5,0,0,5.0,No Charger
+99179,Uniontown,Whitman,5,0,0,5.0,No Charger
+99322,Bickleton,Klickitat,5,0,0,5.0,No Charger
+99348,Prescott,Walla Walla,5,0,0,5.0,No Charger
+98008,Bellevue,King,2339,177,474,4.93,Very High Infrastructure
+98258,Lake Stevens,Snohomish,2405,206,507,4.74,Very High Infrastructure
+98056,Newcastle,King,1969,135,428,4.6,Very High Infrastructure
+98056,Renton,King,1969,135,428,4.6,Very High Infrastructure
+98290,Snohomish,Snohomish,1525,130,337,4.53,Very High Infrastructure
+98026,Edmonds,Snohomish,1934,262,428,4.52,Very High Infrastructure
+98674,Woodland,Clark,329,60,74,4.45,High Infrastructure
+98674,Woodland,Cowlitz,329,60,74,4.45,High Infrastructure
+98444,Parkland,Pierce,394,46,89,4.43,High Infrastructure
+98444,Tacoma,Pierce,394,46,89,4.43,High Infrastructure
+98374,Puyallup,Pierce,1209,101,275,4.4,Very High Infrastructure
+98374,South Hill,Pierce,1209,101,275,4.4,Very High Infrastructure
+98029,Issaquah,King,2889,303,700,4.13,Very High Infrastructure
+98029,Sammamish,King,2889,303,700,4.13,Very High Infrastructure
+98116,Seattle,King,1661,253,405,4.1,Very High Infrastructure
+98310,Bremerton,Kitsap,426,41,104,4.1,Very High Infrastructure
+98118,Seattle,King,2261,259,563,4.02,Very High Infrastructure
+22152,Springfield,Fairfax,4,0,0,4.0,No Charger
+22314,Alexandria,Alexandria,4,0,0,4.0,No Charger
+23455,Virginia Beach,Virginia Beach,4,0,0,4.0,No Charger
+66027,Fort Leavenworth,Leavenworth,4,0,0,4.0,No Charger
+76544,Fort Cavazos,Bell,4,0,0,4.0,No Charger
+76544,Fort Cavazos,Coryell,4,0,0,4.0,No Charger
+76544,Fort Hood,Bell,4,0,0,4.0,No Charger
+76544,Fort Hood,Coryell,4,0,0,4.0,No Charger
+80908,Colorado Springs,El Paso,4,0,0,4.0,No Charger
+80924,Colorado Springs,El Paso,4,0,0,4.0,No Charger
+91913,Chula Vista,San Diego,4,0,0,4.0,No Charger
+92058,Oceanside,San Diego,4,0,0,4.0,No Charger
+92109,San Diego,San Diego,4,0,0,4.0,No Charger
+93230,Hanford,Kings,4,0,0,4.0,No Charger
+94501,Alameda,Alameda,4,0,0,4.0,No Charger
+98235,Clearlake,Skagit,4,0,0,4.0,No Charger
+98243,Deer Harbor,San Juan,4,0,0,4.0,No Charger
+98243,Orcas Is,San Juan,4,0,0,4.0,No Charger
+98326,Clallam Bay,Clallam,4,0,0,4.0,No Charger
+98527,Bay Center,Pacific,4,0,0,4.0,No Charger
+98619,Glenwood,Klickitat,4,0,0,4.0,No Charger
+98643,Rosburg,Wahkiakum,4,0,0,4.0,No Charger
+98813,Bridgeport,Douglas,4,0,0,4.0,No Charger
+98834,Carlton,Okanogan,4,0,0,4.0,No Charger
+98834,Methow,Okanogan,4,0,0,4.0,No Charger
+99013,Ford,Lincoln,4,0,0,4.0,No Charger
+99013,Ford,Stevens,4,0,0,4.0,No Charger
+99040,Wellpinit,Stevens,4,0,0,4.0,No Charger
+99125,Endicott,Whitman,4,0,0,4.0,No Charger
+99130,Garfield,Whitman,4,0,0,4.0,No Charger
+99139,Ione,Pend Oreille,4,0,0,4.0,No Charger
+99147,Lincoln,Lincoln,4,0,0,4.0,No Charger
+99171,St John,Whitman,4,0,0,4.0,No Charger
+99180,Usk,Pend Oreille,4,0,0,4.0,No Charger
+98466,Fircrest,Pierce,872,65,224,3.89,Very High Infrastructure
+98466,Tacoma,Pierce,872,65,224,3.89,Very High Infrastructure
+98466,University Place,Pierce,872,65,224,3.89,Very High Infrastructure
+98249,Freeland,Island,300,34,78,3.85,High Infrastructure
+98249,Langley,Island,300,34,78,3.85,High Infrastructure
+98563,Montesano,Grays Harbor,138,29,36,3.83,Medium Infrastructure
+98146,Burien,King,1000,122,263,3.8,Very High Infrastructure
+98146,Seattle,King,1000,122,263,3.8,Very High Infrastructure
+98045,Maple Valley,King,1146,115,302,3.79,Very High Infrastructure
+98045,North Bend,King,1146,115,302,3.79,Very High Infrastructure
+98045,Snoqualmie Pass,King,1146,115,302,3.79,Very High Infrastructure
+98070,Vashon,King,889,98,242,3.67,Very High Infrastructure
+98282,Camano Island,Island,752,61,205,3.67,Very High Infrastructure
+98406,Tacoma,Pierce,668,93,182,3.67,Very High Infrastructure
+98036,Bothell,Snohomish,1880,214,523,3.59,Very High Infrastructure
+98036,Brier,Snohomish,1880,214,523,3.59,Very High Infrastructure
+98036,Edmonds,Snohomish,1880,214,523,3.59,Very High Infrastructure
+98036,Lynnwood,Snohomish,1880,214,523,3.59,Very High Infrastructure
+98110,Bainbridge Island,Kitsap,2471,278,697,3.55,Very High Infrastructure
+98375,Puyallup,Pierce,669,83,191,3.5,Very High Infrastructure
+98375,South Hill,Pierce,669,83,191,3.5,Very High Infrastructure
+98037,Lynnwood,Snohomish,1310,183,395,3.32,Very High Infrastructure
+99217,Spokane,Spokane,212,29,64,3.31,High Infrastructure
+98373,Puyallup,Pierce,581,73,180,3.23,Very High Infrastructure
+98373,South Hill,Pierce,581,73,180,3.23,Very High Infrastructure
+98686,Vancouver,Clark,976,100,306,3.19,Very High Infrastructure
+98043,Mountlake Terrace,Snohomish,736,96,232,3.17,Very High Infrastructure
+98264,Lynden,Whatcom,368,52,117,3.15,Very High Infrastructure
+98020,Edmonds,Snohomish,1206,244,386,3.12,Very High Infrastructure
+98020,Shoreline,King,1206,244,386,3.12,Very High Infrastructure
+98020,Woodway,Snohomish,1206,244,386,3.12,Very High Infrastructure
+98604,Battle Ground,Clark,1040,121,334,3.11,Very High Infrastructure
+98672,Bz Corner,Klickitat,327,54,105,3.11,Very High Infrastructure
+98672,Husum,Klickitat,327,54,105,3.11,Very High Infrastructure
+98672,Northwestern Lake,Klickitat,327,54,105,3.11,Very High Infrastructure
+98672,Snowden,Klickitat,327,54,105,3.11,Very High Infrastructure
+98672,White Salmon,Klickitat,327,54,105,3.11,Very High Infrastructure
+98672,White Salmon,Skamania,327,54,105,3.11,Very High Infrastructure
+98203,Everett,Snohomish,1015,149,333,3.05,Very High Infrastructure
+98230,Blaine,Whatcom,692,124,227,3.05,Very High Infrastructure
+98942,Naches,Yakima,195,28,64,3.05,High Infrastructure
+98942,Selah,Yakima,195,28,64,3.05,High Infrastructure
+98942,Yakima,Yakima,195,28,64,3.05,High Infrastructure
+98284,Sedro Woolley,Skagit,409,70,135,3.03,Very High Infrastructure
+98284,Sedro Woolley,Whatcom,409,70,135,3.03,Very High Infrastructure
+98284,Sedro-Woolley,Skagit,409,70,135,3.03,Very High Infrastructure
+08641,Joint Base Mdl,Burlington,3,0,0,3.0,No Charger
+20171,Herndon,Fairfax,3,0,0,3.0,No Charger
+20755,Fort George G Meade,Anne Arundel,3,0,0,3.0,No Charger
+20774,Upper Marlboro,Prince George's,3,0,0,3.0,No Charger
+22151,Springfield,Fairfax,3,0,0,3.0,No Charger
+22308,Alexandria,Fairfax,3,0,0,3.0,No Charger
+23323,Chesapeake,Chesapeake,3,0,0,3.0,No Charger
+23707,Portsmouth,Portsmouth,3,0,0,3.0,No Charger
+30909,Augusta,Richmond,3,0,0,3.0,No Charger
+32536,Crestview,Okaloosa,3,0,0,3.0,No Charger
+60048,Libertyville,Lake,3,0,0,3.0,No Charger
+60088,Great Lakes,Lake,3,0,0,3.0,No Charger
+80111,Englewood,Arapahoe,3,0,0,3.0,No Charger
+80111,Greenwood Village,Arapahoe,3,0,0,3.0,No Charger
+89119,Las Vegas,Clark,3,0,0,3.0,No Charger
+92124,San Diego,San Diego,3,0,0,3.0,No Charger
+92154,San Diego,San Diego,3,0,0,3.0,No Charger
+92630,Lake Forest,Orange,3,0,0,3.0,No Charger
+97209,Portland,Multnomah,3,0,0,3.0,No Charger
+98256,Index,Snohomish,3,0,0,3.0,No Charger
+98431,Tacoma,Pierce,3,0,0,3.0,No Charger
+98530,Bucoda,Thurston,3,0,0,3.0,No Charger
+98613,Centerville,Klickitat,3,0,0,3.0,No Charger
+98641,Oysterville,Pacific,3,0,0,3.0,No Charger
+98670,Wahkiacus,Klickitat,3,0,0,3.0,No Charger
+98819,Conconully,Okanogan,3,0,0,3.0,No Charger
+98849,Riverside,Okanogan,3,0,0,3.0,No Charger
+99012,Fairfield,Spokane,3,0,0,3.0,No Charger
+99018,Latah,Spokane,3,0,0,3.0,No Charger
+99033,Tekoa,Whitman,3,0,0,3.0,No Charger
+99117,Creston,Lincoln,3,0,0,3.0,No Charger
+99134,Harrington,Lincoln,3,0,0,3.0,No Charger
+99149,Malden,Whitman,3,0,0,3.0,No Charger
+98625,Kalama,Cowlitz,209,31,71,2.94,High Infrastructure
+98665,Vancouver,Clark,782,171,266,2.94,Very High Infrastructure
+98407,Ruston,Pierce,886,144,303,2.92,Very High Infrastructure
+98407,Tacoma,Pierce,886,144,303,2.92,Very High Infrastructure
+98294,Index,Snohomish,361,69,124,2.91,Very High Infrastructure
+98294,Startup,Snohomish,361,69,124,2.91,Very High Infrastructure
+98294,Sultan,Snohomish,361,69,124,2.91,Very High Infrastructure
+98664,Vancouver,Clark,675,66,232,2.91,Very High Infrastructure
+98332,Gig Harbor,Pierce,1185,170,425,2.79,Very High Infrastructure
+98144,Seattle,King,1794,368,673,2.67,Very High Infrastructure
+99208,Colbert,Spokane,959,181,368,2.61,Very High Infrastructure
+99208,Spokane,Spokane,959,181,368,2.61,Very High Infrastructure
+98252,Granite Falls,Snohomish,248,33,96,2.58,High Infrastructure
+99026,Nine Mile Falls,Spokane,178,29,69,2.58,High Infrastructure
+99026,Nine Mile Falls,Stevens,178,29,69,2.58,High Infrastructure
+98065,North Bend,King,1347,199,538,2.5,Very High Infrastructure
+98065,Snoqualmie,King,1347,199,538,2.5,Very High Infrastructure
+98253,Coupeville,Island,137,26,55,2.49,High Infrastructure
+98253,Greenbank,Island,137,26,55,2.49,High Infrastructure
+99203,Spokane,Spokane,627,112,253,2.48,Very High Infrastructure
+98072,Bothell,King,3631,602,1473,2.47,Very High Infrastructure
+98072,Bothell,Snohomish,3631,602,1473,2.47,Very High Infrastructure
+98072,Duvall,King,3631,602,1473,2.47,Very High Infrastructure
+98072,Kirkland,King,3631,602,1473,2.47,Very High Infrastructure
+98072,Redmond,King,3631,602,1473,2.47,Very High Infrastructure
+98072,Woodinville,King,3631,602,1473,2.47,Very High Infrastructure
+98072,Woodinville,Snohomish,3631,602,1473,2.47,Very High Infrastructure
+98247,Everson,Whatcom,115,30,47,2.45,Medium Infrastructure
+98168,Burien,King,1160,248,475,2.44,Very High Infrastructure
+98168,Seatac,King,1160,248,475,2.44,Very High Infrastructure
+98168,Seattle,King,1160,248,475,2.44,Very High Infrastructure
+98168,Tukwila,King,1160,248,475,2.44,Very High Infrastructure
+98346,Kingston,Kitsap,415,54,173,2.4,Very High Infrastructure
+98125,Seattle,King,2245,444,960,2.34,Very High Infrastructure
+98107,Seattle,King,1554,283,666,2.33,Very High Infrastructure
+99004,Cheney,Spokane,275,35,118,2.33,Very High Infrastructure
+99004,Edwall,Spokane,275,35,118,2.33,Very High Infrastructure
+99004,Spangle,Spokane,275,35,118,2.33,Very High Infrastructure
+99004,Spokane,Spokane,275,35,118,2.33,Very High Infrastructure
+98513,Lacey,Thurston,1049,282,454,2.31,Very High Infrastructure
+98513,Olympia,Thurston,1049,282,454,2.31,Very High Infrastructure
+98198,Des Moines,King,980,196,432,2.27,Very High Infrastructure
+98198,Normandy Park,King,980,196,432,2.27,Very High Infrastructure
+98198,Seatac,King,980,196,432,2.27,Very High Infrastructure
+98198,Seattle,King,980,196,432,2.27,Very High Infrastructure
+98501,Olympia,Thurston,2860,582,1268,2.26,Very High Infrastructure
+98501,Tumwater,Thurston,2860,582,1268,2.26,Very High Infrastructure
+98239,Coupeville,Island,366,70,174,2.1,Very High Infrastructure
+98103,Seattle,King,3146,726,1530,2.06,Very High Infrastructure
+98133,Seattle,King,2216,505,1077,2.06,Very High Infrastructure
+98133,Shoreline,King,2216,505,1077,2.06,Very High Infrastructure
+98626,Kelso,Cowlitz,309,65,152,2.03,Very High Infrastructure
+02840,Newport,Newport,2,0,0,2.0,No Charger
+03042,Epping,Rockingham,2,0,0,2.0,No Charger
+07029,Harrison,Hudson,2,0,0,2.0,No Charger
+11209,Brooklyn,Kings,2,0,0,2.0,No Charger
+13603,Watertown,Jefferson,2,0,0,2.0,No Charger
+20003,Washington,District of Columbia,2,0,0,2.0,No Charger
+20110,Manassas,Manassas,2,0,0,2.0,No Charger
+20601,Waldorf,Charles,2,0,0,2.0,No Charger
+20619,California,St. Mary's,2,0,0,2.0,No Charger
+20878,Gaithersburg,Montgomery,2,0,0,2.0,No Charger
+20882,Gaithersburg,Montgomery,2,0,0,2.0,No Charger
+21009,Abingdon,Harford,2,0,0,2.0,No Charger
+21122,Pasadena,Anne Arundel,2,0,0,2.0,No Charger
+21146,Severna Park,Anne Arundel,2,0,0,2.0,No Charger
+22015,Burke,Fairfax,2,0,0,2.0,No Charger
+22180,Vienna,Fairfax,2,0,0,2.0,No Charger
+22202,Arlington,Arlington,2,0,0,2.0,No Charger
+23168,Toano,James City,2,0,0,2.0,No Charger
+23322,Chesapeake,Chesapeake,2,0,0,2.0,No Charger
+23435,Suffolk,Suffolk,2,0,0,2.0,No Charger
+28327,Carthage,Moore,2,0,0,2.0,No Charger
+29461,Moncks Corner,Berkeley,2,0,0,2.0,No Charger
+31909,Columbus,Muscogee,2,0,0,2.0,No Charger
+32205,Jacksonville,Duval,2,0,0,2.0,No Charger
+32218,Jacksonville,Duval,2,0,0,2.0,No Charger
+32835,Orlando,Orange,2,0,0,2.0,No Charger
+36067,Prattville,Autauga,2,0,0,2.0,No Charger
+62220,Belleville,St. Clair,2,0,0,2.0,No Charger
+63368,O Fallon,St. Charles,2,0,0,2.0,No Charger
+65049,Lake Ozark,Miller,2,0,0,2.0,No Charger
+68123,Bellevue,Sarpy,2,0,0,2.0,No Charger
+70634,Deridder,Beauregard,2,0,0,2.0,No Charger
+78234,Jbsa Ft Sam Houston,Bexar,2,0,0,2.0,No Charger
+78236,Jbsa Lackland,Bexar,2,0,0,2.0,No Charger
+78253,San Antonio,Bexar,2,0,0,2.0,No Charger
+78253,San Antonio,Medina,2,0,0,2.0,No Charger
+78641,Leander,Travis,2,0,0,2.0,No Charger
+80917,Colorado Springs,El Paso,2,0,0,2.0,No Charger
+80921,Colorado Springs,El Paso,2,0,0,2.0,No Charger
+81623,Carbondale,Garfield,2,0,0,2.0,No Charger
+85251,Scottsdale,Maricopa,2,0,0,2.0,No Charger
+89145,Las Vegas,Clark,2,0,0,2.0,No Charger
+89449,Stateline,Douglas,2,0,0,2.0,No Charger
+90068,Los Angeles,Los Angeles,2,0,0,2.0,No Charger
+91302,Calabasas,Los Angeles,2,0,0,2.0,No Charger
+91302,Hidden Hills,Los Angeles,2,0,0,2.0,No Charger
+91911,Chula Vista,San Diego,2,0,0,2.0,No Charger
+91915,Chula Vista,San Diego,2,0,0,2.0,No Charger
+92057,Oceanside,San Diego,2,0,0,2.0,No Charger
+92106,San Diego,San Diego,2,0,0,2.0,No Charger
+92126,San Diego,San Diego,2,0,0,2.0,No Charger
+92127,San Diego,San Diego,2,0,0,2.0,No Charger
+92310,Fort Irwin,San Bernardino,2,0,0,2.0,No Charger
+92503,Riverside,Riverside,2,0,0,2.0,No Charger
+92585,Menifee,Riverside,2,0,0,2.0,No Charger
+92596,Winchester,Riverside,2,0,0,2.0,No Charger
+92656,Aliso Viejo,Orange,2,0,0,2.0,No Charger
+92656,Laguna Hills,Orange,2,0,0,2.0,No Charger
+92886,Yorba Linda,Orange,2,0,0,2.0,No Charger
+93041,Port Hueneme,Ventura,2,0,0,2.0,No Charger
+93505,California City,Kern,2,0,0,2.0,No Charger
+93955,Seaside,Monterey,2,0,0,2.0,No Charger
+94044,Pacifica,San Mateo,2,0,0,2.0,No Charger
+94941,Mill Valley,Marin,2,0,0,2.0,No Charger
+95051,Santa Clara,Santa Clara,2,0,0,2.0,No Charger
+95134,San Jose,Santa Clara,2,0,0,2.0,No Charger
+95747,Roseville,Placer,2,0,0,2.0,No Charger
+97034,Lake Oswego,Clackamas,2,0,0,2.0,No Charger
+97225,Portland,Washington,2,0,0,2.0,No Charger
+98041,Bothell,King,2,0,0,2.0,No Charger
+98111,Seattle,King,2,0,0,2.0,No Charger
+98255,Hamilton,Skagit,2,0,0,2.0,No Charger
+98263,Lyman,Skagit,2,0,0,2.0,No Charger
+98305,Beaver,Clallam,2,0,0,2.0,No Charger
+98335,Artondale,Pierce,1508,337,753,2.0,Very High Infrastructure
+98335,Gig Harbor,Pierce,1508,337,753,2.0,Very High Infrastructure
+98536,Copalis Crossing,Grays Harbor,2,0,0,2.0,No Charger
+98544,Galvin,Lewis,2,0,0,2.0,No Charger
+98558,Mckenna,Pierce,2,0,0,2.0,No Charger
+98581,Ryderwood,Cowlitz,2,0,0,2.0,No Charger
+98628,Klickitat,Klickitat,2,0,0,2.0,No Charger
+98673,Wishram,Klickitat,2,0,0,2.0,No Charger
+98836,Monitor,Chelan,2,0,0,2.0,No Charger
+98921,Buena,Yakima,2,0,0,2.0,No Charger
+98939,Parker,Yakima,2,0,0,2.0,No Charger
+98950,Vantage,Kittitas,2,0,0,2.0,No Charger
+99034,Tumtum,Stevens,2,0,0,2.0,No Charger
+99103,Almira,Grant,2,0,0,2.0,No Charger
+99103,Almira,Lincoln,2,0,0,2.0,No Charger
+99124,Elmer City,Okanogan,2,0,0,2.0,No Charger
+99128,Farmington,Whitman,2,0,0,2.0,No Charger
+99135,Hartline,Grant,2,0,0,2.0,No Charger
+99137,Hunters,Stevens,2,0,0,2.0,No Charger
+99143,Lacrosse,Whitman,2,0,0,2.0,No Charger
+99152,Metaline,Pend Oreille,2,0,0,2.0,No Charger
+99155,Nespelem,Okanogan,2,0,0,2.0,No Charger
+98106,Seattle,King,1195,328,601,1.99,Very High Infrastructure
+98327,Dupont,Pierce,281,62,141,1.99,Very High Infrastructure
+98232,Bow,Skagit,178,27,91,1.96,High Infrastructure
+98408,Tacoma,Pierce,316,66,161,1.96,Very High Infrastructure
+98851,Lakeview,Grant,48,21,25,1.92,Medium Infrastructure
+98851,Soap Lake,Grant,48,21,25,1.92,Medium Infrastructure
+98022,Enumclaw,King,566,116,297,1.91,Very High Infrastructure
+98022,Enumclaw,Pierce,566,116,297,1.91,Very High Infrastructure
+98424,Fife,Pierce,327,47,172,1.9,Very High Infrastructure
+98640,Nahcotta,Pacific,116,28,62,1.87,High Infrastructure
+98640,Ocean Park,Pacific,116,28,62,1.87,High Infrastructure
+98640,Oysterville,Pacific,116,28,62,1.87,High Infrastructure
+98640,Surfside,Pacific,116,28,62,1.87,High Infrastructure
+99037,Spokane,Spokane,241,56,129,1.87,Very High Infrastructure
+99037,Spokane Valley,Spokane,241,56,129,1.87,Very High Infrastructure
+99037,Veradale,Spokane,241,56,129,1.87,Very High Infrastructure
+98465,Tacoma,Pierce,210,34,113,1.86,Very High Infrastructure
+98512,Olympia,Thurston,947,225,526,1.8,Very High Infrastructure
+98512,Tumwater,Thurston,947,225,526,1.8,Very High Infrastructure
+98683,Vancouver,Clark,1133,219,640,1.77,Very High Infrastructure
+98366,Port Orchard,Kitsap,871,189,495,1.76,Very High Infrastructure
+98260,Langley,Island,370,92,216,1.71,Very High Infrastructure
+99027,Newman Lake,Spokane,79,19,47,1.68,Medium Infrastructure
+99027,Otis Orchards,Spokane,79,19,47,1.68,Medium Infrastructure
+99027,Spokane Valley,Spokane,79,19,47,1.68,Medium Infrastructure
+99021,Chattaroy,Spokane,132,34,79,1.67,High Infrastructure
+99021,Mead,Spokane,132,34,79,1.67,High Infrastructure
+99021,Spokane,Spokane,132,34,79,1.67,High Infrastructure
+98229,Bellingham,Skagit,1604,448,966,1.66,Very High Infrastructure
+98229,Bellingham,Whatcom,1604,448,966,1.66,Very High Infrastructure
+98033,Bellevue,King,4683,1126,2843,1.65,Very High Infrastructure
+98033,Kirkland,King,4683,1126,2843,1.65,Very High Infrastructure
+98033,Redmond,King,4683,1126,2843,1.65,Very High Infrastructure
+98034,Bothell,King,3566,1005,2192,1.63,Very High Infrastructure
+98034,Kirkland,King,3566,1005,2192,1.63,Very High Infrastructure
+99320,Benton City,Benton,142,26,88,1.61,High Infrastructure
+99320,West Richland,Benton,142,26,88,1.61,High Infrastructure
+98902,Yakima,Yakima,298,80,188,1.59,Very High Infrastructure
+98001,Algona,King,1262,352,803,1.57,Very High Infrastructure
+98001,Auburn,King,1262,352,803,1.57,Very High Infrastructure
+98001,Federal Way,King,1262,352,803,1.57,Very High Infrastructure
+98001,Kent,King,1262,352,803,1.57,Very High Infrastructure
+98001,Pacific,King,1262,352,803,1.57,Very High Infrastructure
+98148,Burien,King,858,231,551,1.56,Very High Infrastructure
+98148,Des Moines,King,858,231,551,1.56,Very High Infrastructure
+98148,Normandy Park,King,858,231,551,1.56,Very High Infrastructure
+98148,Seatac,King,858,231,551,1.56,Very High Infrastructure
+98148,Seattle,King,858,231,551,1.56,Very High Infrastructure
+98027,Bellevue,King,2515,741,1698,1.48,Very High Infrastructure
+98027,Issaquah,King,2515,741,1698,1.48,Very High Infrastructure
+98027,Maple Valley,King,2515,741,1698,1.48,Very High Infrastructure
+98027,Preston,King,2515,741,1698,1.48,Very High Infrastructure
+98027,Renton,King,2515,741,1698,1.48,Very High Infrastructure
+98382,Gardiner,Jefferson,956,315,659,1.45,Very High Infrastructure
+98382,Sequim,Clallam,956,315,659,1.45,Very High Infrastructure
+98382,Sequim,Jefferson,956,315,659,1.45,Very High Infrastructure
+98632,Cathlamet,Wahkiakum,561,169,392,1.43,Very High Infrastructure
+98632,Longview,Cowlitz,561,169,392,1.43,Very High Infrastructure
+98403,Tacoma,Pierce,275,91,194,1.42,Very High Infrastructure
+98433,Joint Base Lewis Mcchord,Pierce,175,53,125,1.4,Very High Infrastructure
+98433,Tacoma,Pierce,175,53,125,1.4,Very High Infrastructure
+98204,Everett,Snohomish,837,308,607,1.38,Very High Infrastructure
+99204,Spokane,Spokane,108,32,78,1.38,High Infrastructure
+98002,Auburn,King,508,138,375,1.35,Very High Infrastructure
+98837,Moses Lake,Grant,629,226,466,1.35,Very High Infrastructure
+98122,Seattle,King,1830,606,1364,1.34,Very High Infrastructure
+98365,Port Ludlow,Jefferson,270,58,203,1.33,Very High Infrastructure
+98671,Washougal,Clark,976,386,732,1.33,Very High Infrastructure
+98671,Washougal,Skamania,976,386,732,1.33,Very High Infrastructure
+98007,Bellevue,King,1528,472,1179,1.3,Very High Infrastructure
+98055,Kent,King,1036,351,795,1.3,Very High Infrastructure
+98055,Renton,King,1036,351,795,1.3,Very High Infrastructure
+98055,Seattle,King,1036,351,795,1.3,Very High Infrastructure
+98908,Yakima,Yakima,609,233,469,1.3,Very High Infrastructure
+98105,Seattle,King,2140,689,1657,1.29,Very High Infrastructure
+99344,Hatton,Adams,109,39,85,1.28,High Infrastructure
+99344,Othello,Adams,109,39,85,1.28,High Infrastructure
+99344,Othello,Franklin,109,39,85,1.28,High Infrastructure
+99344,Othello,Grant,109,39,85,1.28,High Infrastructure
+98245,Eastsound,San Juan,384,163,302,1.27,Very High Infrastructure
+98245,Orcas Is,San Juan,384,163,302,1.27,Very High Infrastructure
+98188,Seatac,King,2955,988,2357,1.25,Very High Infrastructure
+98188,Seattle,King,2955,988,2357,1.25,Very High Infrastructure
+98188,Tukwila,King,2955,988,2357,1.25,Very High Infrastructure
+98261,Lopez Is,San Juan,195,111,157,1.24,Very High Infrastructure
+98261,Lopez Island,San Juan,195,111,157,1.24,Very High Infrastructure
+98584,Hoodsport,Mason,697,255,561,1.24,Very High Infrastructure
+98584,Shelton,Mason,697,255,561,1.24,Very High Infrastructure
+98502,Olympia,Mason,1372,463,1120,1.23,Very High Infrastructure
+98502,Olympia,Thurston,1372,463,1120,1.23,Very High Infrastructure
+98339,Port Hadlock,Jefferson,88,33,74,1.19,High Infrastructure
+98279,Olga,San Juan,63,35,54,1.17,High Infrastructure
+98279,Orcas Is,San Juan,63,35,54,1.17,High Infrastructure
+99205,Spokane,Spokane,327,116,280,1.17,Very High Infrastructure
+99337,Kennewick,Benton,519,194,444,1.17,Very High Infrastructure
+98312,Bremerton,Kitsap,1026,243,893,1.15,Very High Infrastructure
+98312,Port Orchard,Kitsap,1026,243,893,1.15,Very High Infrastructure
+98358,Nordland,Jefferson,70,27,61,1.15,High Infrastructure
+98363,Port Angeles,Clallam,276,97,239,1.15,Very High Infrastructure
+99006,Chattaroy,Spokane,132,58,115,1.15,Very High Infrastructure
+99006,Clayton,Spokane,132,58,115,1.15,Very High Infrastructure
+99006,Deer Park,Pend Oreille,132,58,115,1.15,Very High Infrastructure
+99006,Deer Park,Spokane,132,58,115,1.15,Very High Infrastructure
+99006,Deer Park,Stevens,132,58,115,1.15,Very High Infrastructure
+98418,Tacoma,Pierce,164,66,144,1.14,Very High Infrastructure
+98221,Anacortes,San Juan,1058,399,935,1.13,Very High Infrastructure
+98221,Anacortes,Skagit,1058,399,935,1.13,Very High Infrastructure
+98221,Decatur Is,San Juan,1058,399,935,1.13,Very High Infrastructure
+98368,Port Townsend,Jefferson,949,354,838,1.13,Very High Infrastructure
+98841,Omak,Okanogan,35,26,31,1.13,Medium Infrastructure
+98802,East Wenatchee,Douglas,498,225,445,1.12,Very High Infrastructure
+98257,La Conner,Skagit,161,64,145,1.11,Very High Infrastructure
+98504,Olympia,Thurston,70,26,63,1.11,High Infrastructure
+98011,Bothell,King,1934,703,1775,1.09,Very High Infrastructure
+98011,Bothell,Snohomish,1934,703,1775,1.09,Very High Infrastructure
+98011,Kirkland,King,1934,703,1775,1.09,Very High Infrastructure
+98108,Seattle,King,1031,496,944,1.09,Very High Infrastructure
+98108,Tukwila,King,1031,496,944,1.09,Very High Infrastructure
+98642,Ridgefield,Clark,1547,652,1426,1.08,Very High Infrastructure
+98661,Vancouver,Clark,1074,500,1003,1.07,Very High Infrastructure
+98579,Rochester,Lewis,200,76,189,1.06,Very High Infrastructure
+98579,Rochester,Thurston,200,76,189,1.06,Very High Infrastructure
+98499,Incorporated,Pierce,459,174,437,1.05,Very High Infrastructure
+98499,Lakewood,Pierce,459,174,437,1.05,Very High Infrastructure
+98503,Lacey,Thurston,1004,387,959,1.05,Very High Infrastructure
+98503,Olympia,Thurston,1004,387,959,1.05,Very High Infrastructure
+98032,Des Moines,King,1051,391,1025,1.03,Very High Infrastructure
+98032,Kent,King,1051,391,1025,1.03,Very High Infrastructure
+98032,Seatac,King,1051,391,1025,1.03,Very High Infrastructure
+98032,Tukwila,King,1051,391,1025,1.03,Very High Infrastructure
+01030,Feeding Hills,Hampden,1,0,0,1.0,No Charger
+01731,Hanscom Afb,Middlesex,1,0,0,1.0,No Charger
+01801,Woburn,Middlesex,1,0,0,1.0,No Charger
+01803,Burlington,Middlesex,1,0,0,1.0,No Charger
+02136,Hyde Park,Suffolk,1,0,0,1.0,No Charger
+02453,Waltham,Middlesex,1,0,0,1.0,No Charger
+02467,Chestnut Hill,Norfolk,1,0,0,1.0,No Charger
+02468,Waban,Middlesex,1,0,0,1.0,No Charger
+02631,Brewster,Barnstable,1,0,0,1.0,No Charger
+02827,Greene,Kent,1,0,0,1.0,No Charger
+02842,Middletown,Newport,1,0,0,1.0,No Charger
+02871,Portsmouth,Newport,1,0,0,1.0,No Charger
+02886,Warwick,Kent,1,0,0,1.0,No Charger
+02909,Providence,Providence,1,0,0,1.0,No Charger
+03804,Portsmouth,Rockingham,1,0,0,1.0,No Charger
+04062,Windham,Cumberland,1,0,0,1.0,No Charger
+04412,Brewer,Penobscot,1,0,0,1.0,No Charger
+06010,Bristol,Hartford,1,0,0,1.0,No Charger
+06335,Gales Ferry,New London,1,0,0,1.0,No Charger
+06360,Norwich,New London,1,0,0,1.0,No Charger
+06371,Old Lyme,New London,1,0,0,1.0,No Charger
+06830,Greenwich,Fairfield,1,0,0,1.0,No Charger
+07042,Montclair,Essex,1,0,0,1.0,No Charger
+07874,Stanhope,Sussex,1,0,0,1.0,No Charger
+08234,Egg Harbor Township,Atlantic,1,0,0,1.0,No Charger
+10025,New York,New York,1,0,0,1.0,No Charger
+10029,New York,New York,1,0,0,1.0,No Charger
+10996,West Point,Orange,1,0,0,1.0,No Charger
+11021,Great Neck,Nassau,1,0,0,1.0,No Charger
+11746,Huntington Station,Suffolk,1,0,0,1.0,No Charger
+12831,Gansevoort,Saratoga,1,0,0,1.0,No Charger
+12833,Greenfield Center,Saratoga,1,0,0,1.0,No Charger
+12866,Saratoga Springs,Saratoga,1,0,0,1.0,No Charger
+13090,Liverpool,Onondaga,1,0,0,1.0,No Charger
+13602,Fort Drum,Jefferson,1,0,0,1.0,No Charger
+14092,Lewiston,Niagara,1,0,0,1.0,No Charger
+15071,Oakdale,Allegheny,1,0,0,1.0,No Charger
+15074,Rochester,Beaver,1,0,0,1.0,No Charger
+15203,Pittsburgh,Allegheny,1,0,0,1.0,No Charger
+15222,Pittsburgh,Allegheny,1,0,0,1.0,No Charger
+16828,Centre Hall,Centre,1,0,0,1.0,No Charger
+17268,Waynesboro,Franklin,1,0,0,1.0,No Charger
+18940,Newtown,Bucks,1,0,0,1.0,No Charger
+19053,Feasterville Trevose,Bucks,1,0,0,1.0,No Charger
+20001,Washington,District of Columbia,1,0,0,1.0,No Charger
+20010,Washington,District of Columbia,1,0,0,1.0,No Charger
+20015,Washington,District of Columbia,1,0,0,1.0,No Charger
+20019,Washington,District of Columbia,1,0,0,1.0,No Charger
+20112,Manassas,Prince William,1,0,0,1.0,No Charger
+20148,Brambleton,Loudoun,1,0,0,1.0,No Charger
+20152,Chantilly,Loudoun,1,0,0,1.0,No Charger
+20166,Sterling,Loudoun,1,0,0,1.0,No Charger
+20169,Haymarket,Prince William,1,0,0,1.0,No Charger
+20602,Waldorf,Charles,1,0,0,1.0,No Charger
+20603,Waldorf,Charles,1,0,0,1.0,No Charger
+20653,Lexington Park,St. Mary's,1,0,0,1.0,No Charger
+20715,Bowie,Prince George's,1,0,0,1.0,No Charger
+20723,Laurel,Howard,1,0,0,1.0,No Charger
+20736,Owings,Calvert,1,0,0,1.0,No Charger
+20744,Fort Washington,Prince George's,1,0,0,1.0,No Charger
+20772,Upper Marlboro,Prince George's,1,0,0,1.0,No Charger
+20814,Bethesda,Montgomery,1,0,0,1.0,No Charger
+20874,Germantown,Montgomery,1,0,0,1.0,No Charger
+21005,Aberdeen Proving Ground,Harford,1,0,0,1.0,No Charger
+21010,Gunpowder,Harford,1,0,0,1.0,No Charger
+21012,Arnold,Anne Arundel,1,0,0,1.0,No Charger
+21037,Edgewater,Anne Arundel,1,0,0,1.0,No Charger
+21042,Ellicott City,Howard,1,0,0,1.0,No Charger
+21076,Hanover,Anne Arundel,1,0,0,1.0,No Charger
+21078,Havre De Grace,Harford,1,0,0,1.0,No Charger
+21114,Crofton,Anne Arundel,1,0,0,1.0,No Charger
+21157,Westminster,Carroll,1,0,0,1.0,No Charger
+21218,Baltimore,Baltimore,1,0,0,1.0,No Charger
+21224,Baltimore,Baltimore,1,0,0,1.0,No Charger
+21401,Annapolis,Anne Arundel,1,0,0,1.0,No Charger
+21409,Annapolis,Anne Arundel,1,0,0,1.0,No Charger
+21701,Frederick,Frederick,1,0,0,1.0,No Charger
+21702,Frederick,Frederick,1,0,0,1.0,No Charger
+21769,Middletown,Frederick,1,0,0,1.0,No Charger
+22003,Annandale,Fairfax,1,0,0,1.0,No Charger
+22026,Dumfries,Prince William,1,0,0,1.0,No Charger
+22041,Falls Church,Fairfax,1,0,0,1.0,No Charger
+22046,Falls Church,Fairfax,1,0,0,1.0,No Charger
+22060,Fort Belvoir,Fairfax,1,0,0,1.0,No Charger
+22079,Lorton,Fairfax,1,0,0,1.0,No Charger
+22101,Mc Lean,Fairfax,1,0,0,1.0,No Charger
+22124,Oakton,Fairfax,1,0,0,1.0,No Charger
+22153,Springfield,Fairfax,1,0,0,1.0,No Charger
+22193,Woodbridge,Prince William,1,0,0,1.0,No Charger
+22203,Arlington,Arlington,1,0,0,1.0,No Charger
+22301,Alexandria,Alexandria,1,0,0,1.0,No Charger
+22303,Alexandria,Fairfax,1,0,0,1.0,No Charger
+22304,Alexandria,Alexandria,1,0,0,1.0,No Charger
+22305,Alexandria,Alexandria,1,0,0,1.0,No Charger
+22309,Alexandria,Fairfax,1,0,0,1.0,No Charger
+22311,Alexandria,Alexandria,1,0,0,1.0,No Charger
+22312,Alexandria,Fairfax,1,0,0,1.0,No Charger
+22405,Fredericksburg,Stafford,1,0,0,1.0,No Charger
+22554,Stafford,Stafford,1,0,0,1.0,No Charger
+22556,Stafford,Stafford,1,0,0,1.0,No Charger
+22801,Rockingham,Rockingham,1,0,0,1.0,No Charger
+22901,Charlottesville,Albemarle,1,0,0,1.0,No Charger
+22923,Barboursville,Orange,1,0,0,1.0,No Charger
+23188,Williamsburg,James City,1,0,0,1.0,No Charger
+23238,Henrico,Goochland,1,0,0,1.0,No Charger
+23320,Chesapeake,Chesapeake,1,0,0,1.0,No Charger
+23321,Chesapeake,Chesapeake,1,0,0,1.0,No Charger
+23434,Suffolk,Suffolk,1,0,0,1.0,No Charger
+23451,Virginia Beach,Virginia Beach,1,0,0,1.0,No Charger
+23452,Virginia Beach,Virginia Beach,1,0,0,1.0,No Charger
+23453,Virginia Beach,Virginia Beach,1,0,0,1.0,No Charger
+23456,Virginia Beach,Virginia Beach,1,0,0,1.0,No Charger
+23462,Virginia Beach,Virginia Beach,1,0,0,1.0,No Charger
+23464,Virginia Beach,Virginia Beach,1,0,0,1.0,No Charger
+23502,Norfolk,Norfolk,1,0,0,1.0,No Charger
+23503,Norfolk,Norfolk,1,0,0,1.0,No Charger
+23518,Norfolk,Norfolk,1,0,0,1.0,No Charger
+23661,Hampton,Hampton,1,0,0,1.0,No Charger
+23691,Yorktown,York,1,0,0,1.0,No Charger
+23831,Chester,Chesterfield,1,0,0,1.0,No Charger
+23836,Chester,Chesterfield,1,0,0,1.0,No Charger
+23875,Prince George,Prince George,1,0,0,1.0,No Charger
+27332,Sanford,Harnett,1,0,0,1.0,No Charger
+27519,Cary,Wake,1,0,0,1.0,No Charger
+27523,Apex,Chatham,1,0,0,1.0,No Charger
+27540,Holly Springs,Wake,1,0,0,1.0,No Charger
+27863,Pikeville,Wayne,1,0,0,1.0,No Charger
+27958,Moyock,Currituck,1,0,0,1.0,No Charger
+28303,Fayetteville,Cumberland,1,0,0,1.0,No Charger
+28306,Fayetteville,Cumberland,1,0,0,1.0,No Charger
+28307,Fort Bragg,Cumberland,1,0,0,1.0,No Charger
+28315,Aberdeen,Moore,1,0,0,1.0,No Charger
+28323,Bunnlevel,Harnett,1,0,0,1.0,No Charger
+28357,Lumber Bridge,Hoke,1,0,0,1.0,No Charger
+28376,Raeford,Hoke,1,0,0,1.0,No Charger
+28394,Vass,Moore,1,0,0,1.0,No Charger
+28540,Jacksonville,Onslow,1,0,0,1.0,No Charger
+28804,Asheville,Buncombe,1,0,0,1.0,No Charger
+29172,West Columbia,Lexington,1,0,0,1.0,No Charger
+29206,Columbia,Richland,1,0,0,1.0,No Charger
+29410,Hanahan,Berkeley,1,0,0,1.0,No Charger
+29420,North Charleston,Dorchester,1,0,0,1.0,No Charger
+29445,Goose Creek,Berkeley,1,0,0,1.0,No Charger
+29483,Summerville,Berkeley,1,0,0,1.0,No Charger
+29544,Galivants Ferry,Horry,1,0,0,1.0,No Charger
+29909,Okatie,Beaufort,1,0,0,1.0,No Charger
+30041,Cumming,Forsyth,1,0,0,1.0,No Charger
+30096,Duluth,Gwinnett,1,0,0,1.0,No Charger
+30316,Atlanta,DeKalb,1,0,0,1.0,No Charger
+30809,Evans,Columbia,1,0,0,1.0,No Charger
+30813,Grovetown,Columbia,1,0,0,1.0,No Charger
+31098,Warner Robins,Houston,1,0,0,1.0,No Charger
+31558,Saint Marys,Camden,1,0,0,1.0,No Charger
+31907,Columbus,Muscogee,1,0,0,1.0,No Charger
+32065,Orange Park,Clay,1,0,0,1.0,No Charger
+32068,Middleburg,Clay,1,0,0,1.0,No Charger
+32073,Orange Park,Clay,1,0,0,1.0,No Charger
+32081,Ponte Vedra,St. Johns,1,0,0,1.0,No Charger
+32207,Jacksonville,Duval,1,0,0,1.0,No Charger
+32233,Jacksonville,Duval,1,0,0,1.0,No Charger
+32250,Jacksonville Beach,Duval,1,0,0,1.0,No Charger
+32256,Jacksonville,Duval,1,0,0,1.0,No Charger
+32259,Saint Johns,St. Johns,1,0,0,1.0,No Charger
+32266,Neptune Beach,Duval,1,0,0,1.0,No Charger
+32504,Pensacola,Escambia,1,0,0,1.0,No Charger
+32578,Niceville,Okaloosa,1,0,0,1.0,No Charger
+32607,Gainesville,Alachua,1,0,0,1.0,No Charger
+32789,Winter Park,Orange,1,0,0,1.0,No Charger
+32828,Orlando,Orange,1,0,0,1.0,No Charger
+32832,Orlando,Orange,1,0,0,1.0,No Charger
+32904,Melbourne,Brevard,1,0,0,1.0,No Charger
+32955,Rockledge,Brevard,1,0,0,1.0,No Charger
+33018,Hialeah,Miami-Dade,1,0,0,1.0,No Charger
+33027,Miramar,Broward,1,0,0,1.0,No Charger
+33065,Coral Springs,Broward,1,0,0,1.0,No Charger
+33146,Coral Gables,Miami-Dade,1,0,0,1.0,No Charger
+33308,Fort Lauderdale,Broward,1,0,0,1.0,No Charger
+33323,Fort Lauderdale,Broward,1,0,0,1.0,No Charger
+33496,Boca Raton,Palm Beach,1,0,0,1.0,No Charger
+33544,Wesley Chapel,Pasco,1,0,0,1.0,No Charger
+33607,Tampa,Hillsborough,1,0,0,1.0,No Charger
+33608,Tampa,Hillsborough,1,0,0,1.0,No Charger
+33610,Tampa,Hillsborough,1,0,0,1.0,No Charger
+33611,Tampa,Hillsborough,1,0,0,1.0,No Charger
+33619,Tampa,Hillsborough,1,0,0,1.0,No Charger
+33647,Tampa,Hillsborough,1,0,0,1.0,No Charger
+34203,Bradenton,Manatee,1,0,0,1.0,No Charger
+34240,Sarasota,Sarasota,1,0,0,1.0,No Charger
+34242,Sarasota,Sarasota,1,0,0,1.0,No Charger
+34606,Spring Hill,Hernando,1,0,0,1.0,No Charger
+34747,Kissimmee,Osceola,1,0,0,1.0,No Charger
+34984,Port Saint Lucie,St. Lucie,1,0,0,1.0,No Charger
+35007,Alabaster,Shelby,1,0,0,1.0,No Charger
+35022,Bessemer,Jefferson,1,0,0,1.0,No Charger
+35758,Madison,Madison,1,0,0,1.0,No Charger
+36113,Montgomery,Montgomery,1,0,0,1.0,No Charger
+36116,Montgomery,Montgomery,1,0,0,1.0,No Charger
+36303,Dothan,Houston,1,0,0,1.0,No Charger
+36362,Fort Novosel,Dale,1,0,0,1.0,No Charger
+37027,Brentwood,Williamson,1,0,0,1.0,No Charger
+37207,Nashville,Davidson,1,0,0,1.0,No Charger
+38002,Arlington,Shelby,1,0,0,1.0,No Charger
+38105,Memphis,Shelby,1,0,0,1.0,No Charger
+38119,Memphis,Shelby,1,0,0,1.0,No Charger
+39532,Biloxi,Harrison,1,0,0,1.0,No Charger
+40026,Goshen,Oldham,1,0,0,1.0,No Charger
+40121,Fort Knox,Meade,1,0,0,1.0,No Charger
+40162,Rineyville,Hardin,1,0,0,1.0,No Charger
+40207,Louisville,Jefferson,1,0,0,1.0,No Charger
+40214,Louisville,Jefferson,1,0,0,1.0,No Charger
+40503,Lexington,Fayette,1,0,0,1.0,No Charger
+44103,Cleveland,Cuyahoga,1,0,0,1.0,No Charger
+44256,Medina,Medina,1,0,0,1.0,No Charger
+44705,Canton,Stark,1,0,0,1.0,No Charger
+45243,Cincinnati,Hamilton,1,0,0,1.0,No Charger
+45434,Beavercreek,Greene,1,0,0,1.0,No Charger
+45458,Dayton,Montgomery,1,0,0,1.0,No Charger
+46802,Fort Wayne,Allen,1,0,0,1.0,No Charger
+46818,Fort Wayne,Allen,1,0,0,1.0,No Charger
+48103,Ann Arbor,Washtenaw,1,0,0,1.0,No Charger
+51040,Onawa,Monona,1,0,0,1.0,No Charger
+52639,Montrose,Lee,1,0,0,1.0,No Charger
+53213,Milwaukee,Milwaukee,1,0,0,1.0,No Charger
+53217,Milwaukee,Milwaukee,1,0,0,1.0,No Charger
+53593,Verona,Dane,1,0,0,1.0,No Charger
+54016,Hudson,St. Croix,1,0,0,1.0,No Charger
+54313,Green Bay,Brown,1,0,0,1.0,No Charger
+54660,Tomah,Monroe,1,0,0,1.0,No Charger
+55401,Minneapolis,Hennepin,1,0,0,1.0,No Charger
+55414,Minneapolis,Hennepin,1,0,0,1.0,No Charger
+55449,Minneapolis,Anoka,1,0,0,1.0,No Charger
+57717,Belle Fourche,Butte,1,0,0,1.0,No Charger
+60016,Des Plaines,Cook,1,0,0,1.0,No Charger
+60047,Lake Zurich,Lake,1,0,0,1.0,No Charger
+60077,Skokie,Cook,1,0,0,1.0,No Charger
+60089,Buffalo Grove,Lake,1,0,0,1.0,No Charger
+60107,Streamwood,Cook,1,0,0,1.0,No Charger
+60134,Geneva,Kane,1,0,0,1.0,No Charger
+60532,Lisle,DuPage,1,0,0,1.0,No Charger
+60616,Chicago,Cook,1,0,0,1.0,No Charger
+60659,Chicago,Cook,1,0,0,1.0,No Charger
+62225,Scott Air Force Base,St. Clair,1,0,0,1.0,No Charger
+62281,Saint Jacob,Madison,1,0,0,1.0,No Charger
+63005,Chesterfield,St. Louis,1,0,0,1.0,No Charger
+63021,Ballwin,St. Louis,1,0,0,1.0,No Charger
+63139,Saint Louis,St. Louis,1,0,0,1.0,No Charger
+64093,Warrensburg,Johnson,1,0,0,1.0,No Charger
+64118,Kansas City,Clay,1,0,0,1.0,No Charger
+64152,Kansas City,Platte,1,0,0,1.0,No Charger
+65473,Fort Leonard Wood,Pulaski,1,0,0,1.0,No Charger
+65571,Summersville,Texas,1,0,0,1.0,No Charger
+65583,Waynesville,Pulaski,1,0,0,1.0,No Charger
+66043,Lansing,Leavenworth,1,0,0,1.0,No Charger
+66502,Manhattan,Pottawatomie,1,0,0,1.0,No Charger
+68022,Elkhorn,Douglas,1,0,0,1.0,No Charger
+68046,Papillion,Sarpy,1,0,0,1.0,No Charger
+70056,Terrytown,Jefferson,1,0,0,1.0,No Charger
+70586,Ville Platte,St. Landry,1,0,0,1.0,No Charger
+71110,Barksdale Afb,Bossier,1,0,0,1.0,No Charger
+71115,Shreveport,Caddo,1,0,0,1.0,No Charger
+72712,Bentonville,Benton,1,0,0,1.0,No Charger
+72714,Bella Vista,Benton,1,0,0,1.0,No Charger
+73071,Norman,Cleveland,1,0,0,1.0,No Charger
+75006,Carrollton,Dallas,1,0,0,1.0,No Charger
+75024,Plano,Collin,1,0,0,1.0,No Charger
+75032,Rockwall,Rockwall,1,0,0,1.0,No Charger
+75165,Waxahachie,Ellis,1,0,0,1.0,No Charger
+75208,Dallas,Dallas,1,0,0,1.0,No Charger
+75407,Princeton,Collin,1,0,0,1.0,No Charger
+76092,Southlake,Tarrant,1,0,0,1.0,No Charger
+76504,Temple,Bell,1,0,0,1.0,No Charger
+76513,Belton,Bell,1,0,0,1.0,No Charger
+76549,Killeen,Bell,1,0,0,1.0,No Charger
+76906,San Angelo,Tom Green,1,0,0,1.0,No Charger
+77002,Houston,Harris,1,0,0,1.0,No Charger
+77008,Houston,Harris,1,0,0,1.0,No Charger
+77057,Houston,Harris,1,0,0,1.0,No Charger
+77521,Baytown,Harris,1,0,0,1.0,No Charger
+77573,League City,Galveston,1,0,0,1.0,No Charger
+78046,Laredo,Webb,1,0,0,1.0,No Charger
+78109,Converse,Bexar,1,0,0,1.0,No Charger
+78222,San Antonio,Bexar,1,0,0,1.0,No Charger
+78244,San Antonio,Bexar,1,0,0,1.0,No Charger
+78259,San Antonio,Bexar,1,0,0,1.0,No Charger
+78413,Corpus Christi,Nueces,1,0,0,1.0,No Charger
+78703,Austin,Travis,1,0,0,1.0,No Charger
+78704,Austin,Travis,1,0,0,1.0,No Charger
+78717,Austin,Williamson,1,0,0,1.0,No Charger
+79908,El Paso,El Paso,1,0,0,1.0,No Charger
+79912,El Paso,El Paso,1,0,0,1.0,No Charger
+79938,El Paso,El Paso,1,0,0,1.0,No Charger
+80104,Castle Rock,Douglas,1,0,0,1.0,No Charger
+80132,Monument,El Paso,1,0,0,1.0,No Charger
+80206,Denver,Denver,1,0,0,1.0,No Charger
+80209,Denver,Denver,1,0,0,1.0,No Charger
+80504,Longmont,Weld,1,0,0,1.0,No Charger
+80547,Timnath,Larimer,1,0,0,1.0,No Charger
+80550,Windsor,Weld,1,0,0,1.0,No Charger
+80902,Colorado Springs,El Paso,1,0,0,1.0,No Charger
+80913,Colorado Springs,El Paso,1,0,0,1.0,No Charger
+80920,Colorado Springs,El Paso,1,0,0,1.0,No Charger
+80927,Colorado Springs,El Paso,1,0,0,1.0,No Charger
+82001,Cheyenne,Laramie,1,0,0,1.0,No Charger
+82009,Cheyenne,Laramie,1,0,0,1.0,No Charger
+83202,Pocatello,Bannock,1,0,0,1.0,No Charger
+83353,Sun Valley,Blaine,1,0,0,1.0,No Charger
+83642,Meridian,Ada,1,0,0,1.0,No Charger
+83702,Boise,Ada,1,0,0,1.0,No Charger
+83814,Coeur D Alene,Kootenai,1,0,0,1.0,No Charger
+83843,Moscow,Latah,1,0,0,1.0,No Charger
+83854,Post Falls,Kootenai,1,0,0,1.0,No Charger
+84118,Salt Lake City,Salt Lake,1,0,0,1.0,No Charger
+84790,Saint George,Washington,1,0,0,1.0,No Charger
+85016,Phoenix,Maricopa,1,0,0,1.0,No Charger
+85053,Phoenix,Maricopa,1,0,0,1.0,No Charger
+85119,Apache Junction,Pinal,1,0,0,1.0,No Charger
+85138,Maricopa,Pinal,1,0,0,1.0,No Charger
+85250,Scottsdale,Maricopa,1,0,0,1.0,No Charger
+85254,Scottsdale,Maricopa,1,0,0,1.0,No Charger
+85255,Scottsdale,Maricopa,1,0,0,1.0,No Charger
+85262,Scottsdale,Maricopa,1,0,0,1.0,No Charger
+85263,Rio Verde,Maricopa,1,0,0,1.0,No Charger
+85268,Fountain Hills,Maricopa,1,0,0,1.0,No Charger
+85281,Tempe,Maricopa,1,0,0,1.0,No Charger
+85339,Laveen,Maricopa,1,0,0,1.0,No Charger
+85364,Yuma,Yuma,1,0,0,1.0,No Charger
+85379,Surprise,Maricopa,1,0,0,1.0,No Charger
+85396,Buckeye,Maricopa,1,0,0,1.0,No Charger
+85629,Sahuarita,Pima,1,0,0,1.0,No Charger
+85648,Rio Rico,Santa Cruz,1,0,0,1.0,No Charger
+85750,Tucson,Pima,1,0,0,1.0,No Charger
+86351,Sedona,Yavapai,1,0,0,1.0,No Charger
+87112,Albuquerque,Bernalillo,1,0,0,1.0,No Charger
+87120,Albuquerque,Bernalillo,1,0,0,1.0,No Charger
+88011,Las Cruces,Doña Ana,1,0,0,1.0,No Charger
+88012,Las Cruces,Doña Ana,1,0,0,1.0,No Charger
+89012,Henderson,Clark,1,0,0,1.0,No Charger
+89032,North Las Vegas,Clark,1,0,0,1.0,No Charger
+89060,Pahrump,Nye,1,0,0,1.0,No Charger
+89084,North Las Vegas,Clark,1,0,0,1.0,No Charger
+89085,North Las Vegas,Clark,1,0,0,1.0,No Charger
+89113,Las Vegas,Clark,1,0,0,1.0,No Charger
+89129,Las Vegas,Clark,1,0,0,1.0,No Charger
+89130,Las Vegas,Clark,1,0,0,1.0,No Charger
+89138,Las Vegas,Clark,1,0,0,1.0,No Charger
+89144,Las Vegas,Clark,1,0,0,1.0,No Charger
+89146,Las Vegas,Clark,1,0,0,1.0,No Charger
+89148,Las Vegas,Clark,1,0,0,1.0,No Charger
+89166,Las Vegas,Clark,1,0,0,1.0,No Charger
+89406,Fallon,Churchill,1,0,0,1.0,No Charger
+89441,Sparks,Washoe,1,0,0,1.0,No Charger
+89502,Reno,Washoe,1,0,0,1.0,No Charger
+89523,Reno,Washoe,1,0,0,1.0,No Charger
+90005,Los Angeles,Los Angeles,1,0,0,1.0,No Charger
+90017,Los Angeles,Los Angeles,1,0,0,1.0,No Charger
+90064,Los Angeles,Los Angeles,1,0,0,1.0,No Charger
+90232,Culver City,Los Angeles,1,0,0,1.0,No Charger
+90242,Downey,Los Angeles,1,0,0,1.0,No Charger
+90250,Hawthorne,Los Angeles,1,0,0,1.0,No Charger
+90504,Torrance,Los Angeles,1,0,0,1.0,No Charger
+90620,Buena Park,Orange,1,0,0,1.0,No Charger
+90717,Lomita,Los Angeles,1,0,0,1.0,No Charger
+90720,Cypress,Orange,1,0,0,1.0,No Charger
+91006,Arcadia,Los Angeles,1,0,0,1.0,No Charger
+91016,Monrovia,Los Angeles,1,0,0,1.0,No Charger
+91307,West Hills,Los Angeles,1,0,0,1.0,No Charger
+91360,Thousand Oaks,Ventura,1,0,0,1.0,No Charger
+91423,Sherman Oaks,Los Angeles,1,0,0,1.0,No Charger
+91950,National City,San Diego,1,0,0,1.0,No Charger
+92020,El Cajon,San Diego,1,0,0,1.0,No Charger
+92027,Escondido,San Diego,1,0,0,1.0,No Charger
+92028,Fallbrook,San Diego,1,0,0,1.0,No Charger
+92037,La Jolla,San Diego,1,0,0,1.0,No Charger
+92040,Lakeside,San Diego,1,0,0,1.0,No Charger
+92056,Oceanside,San Diego,1,0,0,1.0,No Charger
+92065,Ramona,San Diego,1,0,0,1.0,No Charger
+92078,San Marcos,San Diego,1,0,0,1.0,No Charger
+92102,San Diego,San Diego,1,0,0,1.0,No Charger
+92105,San Diego,San Diego,1,0,0,1.0,No Charger
+92107,San Diego,San Diego,1,0,0,1.0,No Charger
+92110,San Diego,San Diego,1,0,0,1.0,No Charger
+92118,Coronado,San Diego,1,0,0,1.0,No Charger
+92119,San Diego,San Diego,1,0,0,1.0,No Charger
+92178,Coronado,San Diego,1,0,0,1.0,No Charger
+92225,Blythe,Riverside,1,0,0,1.0,No Charger
+92234,Cathedral City,Riverside,1,0,0,1.0,No Charger
+92241,Desert Hot Springs,Riverside,1,0,0,1.0,No Charger
+92262,Palm Springs,Riverside,1,0,0,1.0,No Charger
+92311,Barstow,San Bernardino,1,0,0,1.0,No Charger
+92342,Helendale,San Bernardino,1,0,0,1.0,No Charger
+92557,Moreno Valley,Riverside,1,0,0,1.0,No Charger
+92562,Murrieta,Riverside,1,0,0,1.0,No Charger
+92563,Murrieta,Riverside,1,0,0,1.0,No Charger
+92591,Temecula,Riverside,1,0,0,1.0,No Charger
+92595,Wildomar,Riverside,1,0,0,1.0,No Charger
+92614,Irvine,Orange,1,0,0,1.0,No Charger
+92646,Huntington Beach,Orange,1,0,0,1.0,No Charger
+92648,Huntington Beach,Orange,1,0,0,1.0,No Charger
+92677,Laguna Niguel,Orange,1,0,0,1.0,No Charger
+92679,Trabuco Canyon,Orange,1,0,0,1.0,No Charger
+92688,Rancho Santa Margarita,Orange,1,0,0,1.0,No Charger
+92694,Ladera Ranch,Orange,1,0,0,1.0,No Charger
+92782,Tustin,Orange,1,0,0,1.0,No Charger
+92801,Anaheim,Orange,1,0,0,1.0,No Charger
+92844,Garden Grove,Orange,1,0,0,1.0,No Charger
+93010,Camarillo,Ventura,1,0,0,1.0,No Charger
+93012,Camarillo,Ventura,1,0,0,1.0,No Charger
+93036,Oxnard,Ventura,1,0,0,1.0,No Charger
+93245,Lemoore,Kings,1,0,0,1.0,No Charger
+93420,Arroyo Grande,San Luis Obispo,1,0,0,1.0,No Charger
+93523,Edwards,Kern,1,0,0,1.0,No Charger
+93561,Tehachapi,Kern,1,0,0,1.0,No Charger
+93933,Marina,Monterey,1,0,0,1.0,No Charger
+93940,Monterey,Monterey,1,0,0,1.0,No Charger
+93950,Pacific Grove,Monterey,1,0,0,1.0,No Charger
+94040,Mountain View,Santa Clara,1,0,0,1.0,No Charger
+94041,Mountain View,Santa Clara,1,0,0,1.0,No Charger
+94043,Mountain View,Santa Clara,1,0,0,1.0,No Charger
+94063,Redwood City,San Mateo,1,0,0,1.0,No Charger
+94066,San Bruno,San Mateo,1,0,0,1.0,No Charger
+94107,San Francisco,San Francisco,1,0,0,1.0,No Charger
+94115,San Francisco,San Francisco,1,0,0,1.0,No Charger
+94131,San Francisco,San Francisco,1,0,0,1.0,No Charger
+94159,San Francisco,San Francisco,1,0,0,1.0,No Charger
+94303,Palo Alto,Santa Clara,1,0,0,1.0,No Charger
+94510,Benicia,Solano,1,0,0,1.0,No Charger
+94560,Newark,Alameda,1,0,0,1.0,No Charger
+94565,Bay Point,Contra Costa,1,0,0,1.0,No Charger
+94568,Dublin,Alameda,1,0,0,1.0,No Charger
+94590,Vallejo,Solano,1,0,0,1.0,No Charger
+94611,Piedmont,Alameda,1,0,0,1.0,No Charger
+94707,Berkeley,Alameda,1,0,0,1.0,No Charger
+94939,Larkspur,Marin,1,0,0,1.0,No Charger
+94947,Novato,Marin,1,0,0,1.0,No Charger
+95008,Campbell,Santa Clara,1,0,0,1.0,No Charger
+95014,Cupertino,Santa Clara,1,0,0,1.0,No Charger
+95035,Milpitas,Santa Clara,1,0,0,1.0,No Charger
+95070,Saratoga,Santa Clara,1,0,0,1.0,No Charger
+95112,San Jose,Santa Clara,1,0,0,1.0,No Charger
+95117,San Jose,Santa Clara,1,0,0,1.0,No Charger
+95119,San Jose,Santa Clara,1,0,0,1.0,No Charger
+95126,San Jose,Santa Clara,1,0,0,1.0,No Charger
+95131,San Jose,Santa Clara,1,0,0,1.0,No Charger
+95133,San Jose,Santa Clara,1,0,0,1.0,No Charger
+95138,San Jose,Santa Clara,1,0,0,1.0,No Charger
+95330,Lathrop,San Joaquin,1,0,0,1.0,No Charger
+95382,Turlock,Stanislaus,1,0,0,1.0,No Charger
+95391,Tracy,San Joaquin,1,0,0,1.0,No Charger
+95446,Guerneville,Sonoma,1,0,0,1.0,No Charger
+95603,Auburn,Placer,1,0,0,1.0,No Charger
+95670,Rancho Cordova,Sacramento,1,0,0,1.0,No Charger
+95687,Vacaville,Solano,1,0,0,1.0,No Charger
+95688,Vacaville,Solano,1,0,0,1.0,No Charger
+95757,Elk Grove,Sacramento,1,0,0,1.0,No Charger
+95833,Sacramento,Sacramento,1,0,0,1.0,No Charger
+95903,Beale Afb,Yuba,1,0,0,1.0,No Charger
+96753,Kihei,Maui,1,0,0,1.0,No Charger
+96779,Paia,Maui,1,0,0,1.0,No Charger
+96929,Dededo,Guam,1,0,0,1.0,No Charger
+97015,Clackamas,Clackamas,1,0,0,1.0,No Charger
+97024,Fairview,Multnomah,1,0,0,1.0,No Charger
+97035,Lake Oswego,Clackamas,1,0,0,1.0,No Charger
+97042,Mulino,Clackamas,1,0,0,1.0,No Charger
+97060,Troutdale,Multnomah,1,0,0,1.0,No Charger
+97080,Gresham,Multnomah,1,0,0,1.0,No Charger
+97123,Hillsboro,Washington,1,0,0,1.0,No Charger
+97138,Seaside,Clatsop,1,0,0,1.0,No Charger
+97202,Portland,Multnomah,1,0,0,1.0,No Charger
+97208,Portland,Multnomah,1,0,0,1.0,No Charger
+97213,Portland,Multnomah,1,0,0,1.0,No Charger
+97229,Portland,Washington,1,0,0,1.0,No Charger
+97230,Portland,Multnomah,1,0,0,1.0,No Charger
+97239,Portland,Multnomah,1,0,0,1.0,No Charger
+97267,Portland,Clackamas,1,0,0,1.0,No Charger
+97304,Salem,Polk,1,0,0,1.0,No Charger
+97330,Corvallis,Benton,1,0,0,1.0,No Charger
+97471,Roseburg,Douglas,1,0,0,1.0,No Charger
+97702,Bend,Deschutes,1,0,0,1.0,No Charger
+97862,Milton Freewater,Umatilla,1,0,0,1.0,No Charger
+98064,Kent,King,1,0,0,1.0,No Charger
+98160,Seattle,King,1,0,0,1.0,No Charger
+98231,Blaine,Whatcom,1,0,0,1.0,No Charger
+98238,Conway,Skagit,1,0,0,1.0,No Charger
+98371,Edgewood,Pierce,735,386,732,1.0,Very High Infrastructure
+98371,Puyallup,Pierce,735,386,732,1.0,Very High Infrastructure
+98392,Poulsbo,Kitsap,105,43,105,1.0,Very High Infrastructure
+98392,Suquamish,Kitsap,105,43,105,1.0,Very High Infrastructure
+98411,Tacoma,Pierce,1,0,0,1.0,No Charger
+98416,Tacoma,Pierce,1,0,0,1.0,No Charger
+98417,Tacoma,Pierce,1,0,0,1.0,No Charger
+98493,Tacoma,Pierce,1,0,0,1.0,No Charger
+98496,Lakewood,Pierce,1,0,0,1.0,No Charger
+98539,Doty,Lewis,1,0,0,1.0,No Charger
+98560,Matlock,Mason,1,0,0,1.0,No Charger
+98583,Satsop,Grays Harbor,1,0,0,1.0,No Charger
+98668,Vancouver,Clark,1,0,0,1.0,No Charger
+98811,Ardenvoir,Chelan,1,0,0,1.0,No Charger
+98821,Dryden,Chelan,1,0,0,1.0,No Charger
+98829,Malott,Okanogan,1,0,0,1.0,No Charger
+98853,Stratford,Grant,1,0,0,1.0,No Charger
+99017,Lamont,Whitman,1,0,0,1.0,No Charger
+99039,Waverly,Spokane,1,0,0,1.0,No Charger
+99102,Albion,Whitman,1,0,0,1.0,No Charger
+99105,Benge,Adams,1,0,0,1.0,No Charger
+99121,Danville,Ferry,1,0,0,1.0,No Charger
+99129,Fruitland,Stevens,1,0,0,1.0,No Charger
+99131,Gifford,Stevens,1,0,0,1.0,No Charger
+99146,Laurier,Ferry,1,0,0,1.0,No Charger
+99150,Malo,Ferry,1,0,0,1.0,No Charger
+99157,Northport,Stevens,1,0,0,1.0,No Charger
+99329,Dixie,Walla Walla,1,0,0,1.0,No Charger
+99335,Kahlotus,Franklin,1,0,0,1.0,No Charger
+99345,Paterson,Benton,1,0,0,1.0,No Charger
+99356,Roosevelt,Klickitat,1,0,0,1.0,No Charger
+99517,Anchorage,Anchorage,1,0,0,1.0,No Charger
+98237,Concrete,Skagit,61,26,62,0.98,High Infrastructure
+98277,Oak Harbor,Island,804,507,817,0.98,Very High Infrastructure
+98592,Union,Mason,92,30,95,0.97,High Infrastructure
+98662,Vancouver,Clark,961,415,986,0.97,Very High Infrastructure
+98516,Lacey,Thurston,1295,746,1342,0.96,Very High Infrastructure
+98516,Olympia,Thurston,1295,746,1342,0.96,Very High Infrastructure
+98922,Cle Elum,Kittitas,375,149,389,0.96,Very High Infrastructure
+98930,Grandview,Benton,72,26,77,0.94,High Infrastructure
+98930,Grandview,Yakima,72,26,77,0.94,High Infrastructure
+98930,Mabton,Yakima,72,26,77,0.94,High Infrastructure
+99352,Rich,Benton,1221,527,1296,0.94,Very High Infrastructure
+99352,Richland,Benton,1221,527,1296,0.94,Very High Infrastructure
+98052,Redmond,King,6928,3034,7473,0.93,Very High Infrastructure
+98052,Unknown,Unknown,6928,3034,7473,0.93,Very High Infrastructure
+98052,Woodinville,King,6928,3034,7473,0.93,Very High Infrastructure
+98102,Seattle,King,1126,577,1206,0.93,Very High Infrastructure
+98937,Naches,Yakima,48,28,53,0.91,High Infrastructure
+98937,Tieton,Yakima,48,28,53,0.91,High Infrastructure
+98226,Bellingham,Whatcom,1558,766,1789,0.87,Very High Infrastructure
+98372,Edgewood,Pierce,633,330,736,0.86,Very High Infrastructure
+98372,Puyallup,Pierce,633,330,736,0.86,Very High Infrastructure
+98223,Arlington,Snohomish,1044,578,1227,0.85,Very High Infrastructure
+98663,Vancouver,Clark,426,194,504,0.85,Very High Infrastructure
+98266,Maple Falls,Whatcom,61,30,73,0.84,High Infrastructure
+98532,Chehalis,Lewis,379,252,451,0.84,Very High Infrastructure
+98532,Curtis,Lewis,379,252,451,0.84,Very High Infrastructure
+98532,Ethel,Lewis,379,252,451,0.84,Very High Infrastructure
+98532,Napavine,Lewis,379,252,451,0.84,Very High Infrastructure
+98532,Onalaska,Lewis,379,252,451,0.84,Very High Infrastructure
+98569,Ocean Shores,Grays Harbor,247,129,305,0.81,Very High Infrastructure
+98003,Federal Way,King,988,579,1239,0.8,Very High Infrastructure
+98383,Silverdale,Kitsap,615,288,798,0.77,Very High Infrastructure
+98390,Sumner,Pierce,281,129,376,0.75,Very High Infrastructure
+98855,Tonasket,Okanogan,30,35,40,0.75,Medium Infrastructure
+99206,Spokane,Spokane,459,232,608,0.75,Very High Infrastructure
+99206,Spokane Valley,Spokane,459,232,608,0.75,Very High Infrastructure
+98250,Friday Harbor,San Juan,595,345,815,0.73,Very High Infrastructure
+98250,San Juan Is,San Juan,595,345,815,0.73,Very High Infrastructure
+98201,Everett,Snohomish,681,373,943,0.72,Very High Infrastructure
+99016,Greenacres,Spokane,417,283,578,0.72,Very High Infrastructure
+99016,Liberty Lake,Spokane,417,283,578,0.72,Very High Infrastructure
+99016,Spokane Valley,Spokane,417,283,578,0.72,Very High Infrastructure
+99016,Veradale,Spokane,417,283,578,0.72,Very High Infrastructure
+98531,Centralia,Lewis,430,267,618,0.7,Very High Infrastructure
+98531,Centralia,Thurston,430,267,618,0.7,Very High Infrastructure
+98531,Chehalis,Lewis,430,267,618,0.7,Very High Infrastructure
+98660,Vancouver,Clark,555,311,821,0.68,Very High Infrastructure
+99161,Palouse,Whitman,32,33,47,0.68,Medium Infrastructure
+98612,Cathlamet,Wahkiakum,68,67,101,0.67,Very High Infrastructure
+98856,Twisp,Okanogan,71,58,107,0.66,Very High Infrastructure
+98856,Winthrop,Okanogan,71,58,107,0.66,Very High Infrastructure
+99301,Pasc,Franklin,1199,780,1849,0.65,Very High Infrastructure
+99301,Pasco,Franklin,1199,780,1849,0.65,Very High Infrastructure
+98119,Seattle,King,1366,900,2144,0.64,Very High Infrastructure
+98281,Point Roberts,Whatcom,91,85,145,0.63,Very High Infrastructure
+98325,Chimacum,Jefferson,45,33,72,0.63,High Infrastructure
+98325,Port Townsend,Jefferson,45,33,72,0.63,High Infrastructure
+98370,Bremerton,Kitsap,1250,754,1994,0.63,Very High Infrastructure
+98370,Indianola,Kitsap,1250,754,1994,0.63,Very High Infrastructure
+98370,Kingston,Kitsap,1250,754,1994,0.63,Very High Infrastructure
+98370,Port Gamble,Kitsap,1250,754,1994,0.63,Very High Infrastructure
+98370,Poulsbo,Kitsap,1250,754,1994,0.63,Very High Infrastructure
+98370,Pouslbo,Kitsap,1250,754,1994,0.63,Very High Infrastructure
+98057,Renton,King,1028,724,1670,0.62,Very High Infrastructure
+98405,Tacoma,Pierce,454,373,773,0.59,Very High Infrastructure
+98104,Seattle,King,1403,1026,2435,0.58,Very High Infrastructure
+99212,Spokane,Spokane,378,231,657,0.58,Very High Infrastructure
+99212,Spokane Valley,Spokane,378,231,657,0.58,Very High Infrastructure
+99216,Spokane,Spokane,270,188,464,0.58,Very High Infrastructure
+99216,Spokane Valley,Spokane,270,188,464,0.58,Very High Infrastructure
+99336,Kennewick,Benton,500,383,857,0.58,Very High Infrastructure
+98541,Elma,Grays Harbor,102,60,180,0.57,Very High Infrastructure
+98541,Elma,Mason,102,60,180,0.57,Very High Infrastructure
+98361,Packwood,Lewis,40,55,72,0.56,High Infrastructure
+99223,Spokane,Spokane,745,627,1336,0.56,Very High Infrastructure
+99223,Spokane Valley,Spokane,745,627,1336,0.56,Very High Infrastructure
+99223,Valleyford,Spokane,745,627,1336,0.56,Very High Infrastructure
+98233,Burlington,Skagit,442,381,825,0.54,Very High Infrastructure
+98944,Sunnyside,Yakima,117,65,218,0.54,Very High Infrastructure
+98134,Seattle,King,905,824,1738,0.52,Very High Infrastructure
+98273,Mount Vernon,Skagit,591,478,1162,0.51,Very High Infrastructure
+98362,Port Angeles,Clallam,486,454,950,0.51,Very High Infrastructure
+98801,Wenatchee,Chelan,786,707,1537,0.51,Very High Infrastructure
+98822,Entiat,Chelan,39,32,77,0.51,High Infrastructure
+98926,Ellensburg,Kittitas,508,423,1024,0.5,Very High Infrastructure
+98926,Kittitas,Kittitas,508,423,1024,0.5,Very High Infrastructure
+98926,Thorp,Kittitas,508,423,1024,0.5,Very High Infrastructure
+99141,Kettle Falls,Ferry,52,48,105,0.5,Very High Infrastructure
+99141,Kettle Falls,Stevens,52,48,105,0.5,Very High Infrastructure
+99207,Spokane,Spokane,188,175,380,0.49,Very High Infrastructure
+98816,Chelan,Chelan,251,145,529,0.47,Very High Infrastructure
+98816,Chelan,Okanogan,251,145,529,0.47,Very High Infrastructure
+98848,Quincy,Douglas,180,174,387,0.47,Very High Infrastructure
+98848,Quincy,Grant,180,174,387,0.47,Very High Infrastructure
+98589,Tenino,Thurston,148,161,322,0.46,Very High Infrastructure
+98862,Winthrop,Okanogan,163,181,366,0.45,Very High Infrastructure
+99362,Walla Walla,Walla Walla,634,660,1441,0.44,Very High Infrastructure
+99362,Walla Walla Co,Walla Walla,634,660,1441,0.44,Very High Infrastructure
+99118,Curlew,Ferry,12,20,28,0.43,Medium Infrastructure
+98953,Zillah,Yakima,58,59,139,0.42,Very High Infrastructure
+99156,Newport,Pend Oreille,82,68,197,0.42,Very High Infrastructure
+98225,Bellingham,Whatcom,1566,1634,3793,0.41,Very High Infrastructure
+99338,Kennewick,Benton,669,717,1691,0.4,Very High Infrastructure
+99338,Richland,Benton,669,717,1691,0.4,Very High Infrastructure
+98005,Bellevue,King,2090,2260,5439,0.38,Very High Infrastructure
+98826,Leavenworth,Chelan,447,540,1170,0.38,Very High Infrastructure
+99324,College Place,Walla Walla,117,139,315,0.37,Very High Infrastructure
+99361,Waitsburg,Walla Walla,13,26,35,0.37,Medium Infrastructure
+98520,Aberdeen,Grays Harbor,285,326,816,0.35,Very High Infrastructure
+99109,Chewelah,Stevens,39,51,113,0.35,Very High Infrastructure
+99019,Greenacres,Spokane,418,471,1214,0.34,Very High Infrastructure
+99019,Liberty Lake,Spokane,418,471,1214,0.34,Very High Infrastructure
+98571,Pacific Beach,Grays Harbor,38,55,114,0.33,Very High Infrastructure
+98595,Westport,Grays Harbor,52,80,157,0.33,Very High Infrastructure
+99031,Spangle,Spokane,23,30,72,0.32,High Infrastructure
+99031,Spokane,Spokane,23,30,72,0.32,High Infrastructure
+98620,Centerville,Klickitat,55,109,179,0.31,Very High Infrastructure
+98620,Goldendale,Klickitat,55,109,179,0.31,Very High Infrastructure
+98620,Maryhill,Klickitat,55,109,179,0.31,Very High Infrastructure
+98620,Roosevelt,Klickitat,55,109,179,0.31,Very High Infrastructure
+98684,Vancouver,Clark,859,1260,2748,0.31,Very High Infrastructure
+98831,Manson,Chelan,118,154,375,0.31,Very High Infrastructure
+99403,Clarkston,Asotin,99,135,318,0.31,Very High Infrastructure
+98648,Stevenson,Skamania,80,90,271,0.3,Very High Infrastructure
+98833,Mazama,Okanogan,28,29,94,0.3,High Infrastructure
+98833,Winthrop,Okanogan,28,29,94,0.3,High Infrastructure
+99166,Republic,Ferry,22,25,77,0.29,High Infrastructure
+98271,Marysville,Snohomish,739,1214,2634,0.28,Very High Infrastructure
+98271,Stanwood,Snohomish,739,1214,2634,0.28,Very High Infrastructure
+98271,Tulalip,Snohomish,739,1214,2634,0.28,Very High Infrastructure
+99022,Cheney,Spokane,86,120,303,0.28,Very High Infrastructure
+99022,Medical Lake,Spokane,86,120,303,0.28,Very High Infrastructure
+98564,Mossyrock,Lewis,44,83,169,0.26,Very High Infrastructure
+99122,Davenport,Lincoln,44,86,171,0.26,Very High Infrastructure
+99122,Deer Meadows,Lincoln,44,86,171,0.26,Very High Infrastructure
+99122,Seven Bays,Lincoln,44,86,171,0.26,Very High Infrastructure
+98355,Mineral,Lewis,22,59,88,0.25,High Infrastructure
+98409,Tacoma,Pierce,478,716,1999,0.24,Very High Infrastructure
+99163,Pullman,Whitman,452,731,1892,0.24,Very High Infrastructure
+98844,Oroville,Okanogan,28,51,120,0.23,Very High Infrastructure
+98951,Wapato,Yakima,43,109,191,0.23,Very High Infrastructure
+98951,Zillah,Yakima,43,109,191,0.23,Very High Infrastructure
+99224,Cheney,Spokane,598,1085,2594,0.23,Very High Infrastructure
+99224,Medical Lake,Spokane,598,1085,2594,0.23,Very High Infrastructure
+99224,Nine Mile Falls,Spokane,598,1085,2594,0.23,Very High Infrastructure
+99224,Spokane,Spokane,598,1085,2594,0.23,Very High Infrastructure
+99326,Connell,Franklin,25,63,110,0.23,Very High Infrastructure
+98903,Union Gap,Yakima,184,430,839,0.22,Very High Infrastructure
+98903,Yakima,Yakima,184,430,839,0.22,Very High Infrastructure
+98068,Snoqualmie Pass,King,45,65,210,0.21,Very High Infrastructure
+98068,Snoqualmie Pass,Kittitas,45,65,210,0.21,Very High Infrastructure
+98337,Bremerton,Kitsap,156,281,740,0.21,Very High Infrastructure
+99115,Coulee City,Douglas,22,54,104,0.21,Very High Infrastructure
+99115,Coulee City,Grant,22,54,104,0.21,Very High Infrastructure
+98004,Beaux Arts,King,4125,8453,20134,0.2,Very High Infrastructure
+98004,Bellevue,King,4125,8453,20134,0.2,Very High Infrastructure
+98004,Clyde Hill,King,4125,8453,20134,0.2,Very High Infrastructure
+98004,Hunts Point,King,4125,8453,20134,0.2,Very High Infrastructure
+98004,Kirkland,King,4125,8453,20134,0.2,Very High Infrastructure
+98004,Yarrow Point,King,4125,8453,20134,0.2,Very High Infrastructure
+99114,Colville,Stevens,84,155,416,0.2,Very High Infrastructure
+99201,Spokane,Spokane,232,454,1143,0.2,Very High Infrastructure
+99202,Spokane,Spokane,268,539,1325,0.2,Very High Infrastructure
+99218,Spokane,Spokane,206,465,1042,0.2,Very High Infrastructure
+98336,Glenoma,Lewis,9,24,47,0.19,Medium Infrastructure
+99328,Dayton,Columbia,26,53,139,0.19,Very High Infrastructure
+98590,North Cove,Pacific,13,30,73,0.18,High Infrastructure
+98590,Tokeland,Pacific,13,30,73,0.18,High Infrastructure
+98101,Seattle,King,834,1894,4919,0.17,Very High Infrastructure
+98109,Seattle,King,1956,5408,11812,0.17,Very High Infrastructure
+98241,Darrington,Skagit,30,63,183,0.16,Very High Infrastructure
+98241,Darrington,Snohomish,30,63,183,0.16,Very High Infrastructure
+99116,Coulee Dam,Douglas,10,40,61,0.16,High Infrastructure
+99116,Coulee Dam,Okanogan,10,40,61,0.16,High Infrastructure
+99323,Burbank,Walla Walla,21,58,131,0.16,Very High Infrastructure
+98356,Morton,Lewis,28,122,181,0.15,Very High Infrastructure
+98377,Packwood,Lewis,15,80,109,0.14,Very High Infrastructure
+98377,Randle,Lewis,15,80,109,0.14,Very High Infrastructure
+98644,Seaview,Pacific,9,29,68,0.13,High Infrastructure
+99170,Rosalia,Spokane,15,54,114,0.13,Very High Infrastructure
+99170,Rosalia,Whitman,15,54,114,0.13,Very High Infrastructure
+98385,South Prairie,Pierce,6,34,51,0.12,High Infrastructure
+98605,Bingen,Klickitat,14,72,120,0.12,Very High Infrastructure
+98605,Bingen,Skamania,14,72,120,0.12,Very High Infrastructure
+98901,Moxee,Yakima,222,841,1918,0.12,Very High Infrastructure
+98901,Yakima,Kittitas,222,841,1918,0.12,Very High Infrastructure
+98901,Yakima,Yakima,222,841,1918,0.12,Very High Infrastructure
+99354,Richland,Benton,513,1676,4118,0.12,Very High Infrastructure
+98402,Tacoma,Pierce,240,860,2278,0.11,Very High Infrastructure
+98526,Amanda Park,Grays Harbor,7,43,62,0.11,High Infrastructure
+98948,Toppenish,Yakima,34,129,303,0.11,Very High Infrastructure
+98304,Ashford,Lewis,31,127,320,0.1,Very High Infrastructure
+98304,Ashford,Pierce,31,127,320,0.1,Very High Infrastructure
+98121,Seattle,King,1199,5471,12883,0.09,Very High Infrastructure
+98535,Copalis Beach,Grays Harbor,11,33,118,0.09,Very High Infrastructure
+98631,Long Beach,Pacific,64,269,715,0.09,Very High Infrastructure
+98631,Ocean Park,Pacific,64,269,715,0.09,Very High Infrastructure
+98288,Skykomish,King,11,65,137,0.08,Very High Infrastructure
+98582,Salkum,Lewis,6,70,76,0.08,High Infrastructure
+98586,Bay Center,Pacific,11,60,143,0.08,Very High Infrastructure
+98586,Nemah,Pacific,11,60,143,0.08,Very High Infrastructure
+98586,South Bend,Pacific,11,60,143,0.08,Very High Infrastructure
+98840,Malott,Okanogan,16,55,190,0.08,Very High Infrastructure
+98840,Okanogan,Okanogan,16,55,190,0.08,Very High Infrastructure
+99001,Airway Heights,Spokane,50,197,612,0.08,Very High Infrastructure
+99011,Fairchild Air Force Base,Spokane,29,126,372,0.08,Very High Infrastructure
+98616,Cougar,Cowlitz,3,29,44,0.07,Medium Infrastructure
+98846,Methow,Okanogan,11,57,148,0.07,Very High Infrastructure
+98846,Pateros,Okanogan,11,57,148,0.07,Very High Infrastructure
+98315,Silverdale,Kitsap,40,320,648,0.06,Very High Infrastructure
+98357,Neah Bay,Clallam,11,90,197,0.06,Very High Infrastructure
+98562,Moclips,Grays Harbor,7,53,118,0.06,Very High Infrastructure
+98575,Quinault,Grays Harbor,4,27,62,0.06,High Infrastructure
+98331,Forks,Clallam,27,211,531,0.05,Very High Infrastructure
+98331,Forks,Jefferson,27,211,531,0.05,Very High Infrastructure
+99119,Cusick,Pend Oreille,11,61,218,0.05,Very High Infrastructure
+99169,Ritzville,Adams,30,254,576,0.05,Very High Infrastructure
+98267,Marblemount,Skagit,6,86,156,0.04,Very High Infrastructure
+98330,Elbe,Pierce,4,61,94,0.04,High Infrastructure
+98421,Tacoma,Pierce,39,374,886,0.04,Very High Infrastructure
+98952,White Swan,Yakima,2,31,49,0.04,Medium Infrastructure
+98124,Seattle,King,4,47,156,0.03,Very High Infrastructure
+98345,Keyport,Kitsap,18,53,699,0.03,Very High Infrastructure
+99138,Inchelium,Ferry,4,59,146,0.03,Very High Infrastructure
+10009,New York,New York,1,27,93,0.01,High Infrastructure
+98283,Rockport,Skagit,1,63,144,0.01,Very High Infrastructure
+98314,Bremerton,Kitsap,6,106,441,0.01,Very High Infrastructure
+98507,Olympia,Thurston,1,30,103,0.01,Very High Infrastructure
+99032,Sprague,Lincoln,3,90,218,0.01,Very High Infrastructure
+99371,Washtucna,Adams,1,25,84,0.01,High Infrastructure
+98164,Seattle,King,1,403,871,0.0,Very High Infrastructure
+98195,Seattle,King,1,145,367,0.0,Very High Infrastructure
+99251,Spokane,Spokane,1,116,280,0.0,Very High Infrastructure

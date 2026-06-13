@@ -1,0 +1,9 @@
+table_name,total_rows
+fact_ev_population,285822
+dim_location,4509
+dim_vehicle,243
+dim_time,12
+dim_charging_infrastructure,1159
+raw_elt_ev_population,285822
+raw_elt_nrel_stations_augmented,100000
+elt_ev_enriched_analytics,285822

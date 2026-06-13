@@ -1,0 +1,11 @@
+postal_code,city,county,vehicle_count_by_zip,total_chargers,vehicles_per_charger,charging_demand_pressure
+98031,Kent,King,1673,0,1673.0,Charging Gap Area
+98031,Renton,King,1673,0,1673.0,Charging Gap Area
+98023,Federal Way,King,1451,0,1451.0,Charging Gap Area
+98019,Carnation,King,986,0,986.0,Charging Gap Area
+98019,Duvall,King,986,0,986.0,Charging Gap Area
+98506,Lacey,Thurston,795,0,795.0,Charging Gap Area
+98506,Olympia,Thurston,795,0,795.0,Charging Gap Area
+98248,Ferndale,Whatcom,674,0,674.0,Charging Gap Area
+98498,Lakewood,Pierce,662,0,662.0,Charging Gap Area
+98010,Black Diamond,King,606,0,606.0,Charging Gap Area

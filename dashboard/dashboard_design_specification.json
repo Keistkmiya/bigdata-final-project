@@ -1,0 +1,139 @@
+{
+  "dashboard_title": "Washington Electric Vehicle and Charging Infrastructure Analytics Dashboard",
+  "data_source": {
+    "warehouse": "/content/bigdata_final_project/warehouse/ev_bigdata_warehouse.db",
+    "export_folder": "/content/bigdata_final_project/dashboard/dashboard_datasets",
+    "connection_option": [
+      "Connect dashboard tool directly to SQLite warehouse",
+      "Import exported CSV files from dashboard_datasets folder"
+    ]
+  },
+  "kpi_cards": [
+    {
+      "metric": "Total EV Records",
+      "source_view": "vw_dashboard_kpi",
+      "field": "total_ev_records"
+    },
+    {
+      "metric": "Unique EV Count",
+      "source_view": "vw_dashboard_kpi",
+      "field": "unique_ev_count"
+    },
+    {
+      "metric": "Total Cities",
+      "source_view": "vw_dashboard_kpi",
+      "field": "total_cities"
+    },
+    {
+      "metric": "Total Counties",
+      "source_view": "vw_dashboard_kpi",
+      "field": "total_counties"
+    },
+    {
+      "metric": "Average Electric Range",
+      "source_view": "vw_dashboard_kpi",
+      "field": "avg_electric_range"
+    },
+    {
+      "metric": "Average Vehicles per Charger",
+      "source_view": "vw_dashboard_kpi",
+      "field": "avg_vehicles_per_charger"
+    }
+  ],
+  "visualizations": [
+    {
+      "chart_name": "EV Trend by Model Year",
+      "chart_type": "Line Chart",
+      "source_view": "vw_dashboard_ev_trend_by_year",
+      "x_axis": "model_year",
+      "y_axis": "total_vehicles",
+      "purpose": "Menampilkan tren jumlah kendaraan listrik berdasarkan tahun model."
+    },
+    {
+      "chart_name": "EV Type Distribution",
+      "chart_type": "Donut Chart / Pie Chart",
+      "source_view": "vw_dashboard_ev_type_distribution",
+      "category": "electric_vehicle_type",
+      "value": "total_vehicles",
+      "purpose": "Menampilkan proporsi BEV dan PHEV."
+    },
+    {
+      "chart_name": "Top Vehicle Make",
+      "chart_type": "Bar Chart",
+      "source_view": "vw_dashboard_top_make",
+      "x_axis": "make",
+      "y_axis": "total_vehicles",
+      "purpose": "Menampilkan merek kendaraan listrik paling dominan."
+    },
+    {
+      "chart_name": "Top City by EV Population",
+      "chart_type": "Bar Chart",
+      "source_view": "vw_dashboard_top_city",
+      "x_axis": "city",
+      "y_axis": "total_vehicles",
+      "purpose": "Menampilkan kota dengan populasi kendaraan listrik tertinggi."
+    },
+    {
+      "chart_name": "Charging Infrastructure Level",
+      "chart_type": "Column Chart",
+      "source_view": "vw_dashboard_charging_infrastructure",
+      "x_axis": "charging_infrastructure_level",
+      "y_axis": "total_vehicle_records",
+      "purpose": "Membandingkan jumlah kendaraan berdasarkan tingkat infrastruktur charging."
+    },
+    {
+      "chart_name": "Charging Gap by ZIP Code",
+      "chart_type": "Table",
+      "source_view": "vw_dashboard_zip_charging_gap",
+      "columns": [
+        "postal_code",
+        "city",
+        "county",
+        "total_vehicles_by_zip",
+        "station_count",
+        "total_chargers",
+        "vehicles_per_charger",
+        "charging_infrastructure_level"
+      ],
+      "purpose": "Mengidentifikasi ZIP code dengan kebutuhan charger tinggi."
+    },
+    {
+      "chart_name": "BEV Ratio by County",
+      "chart_type": "Bar Chart",
+      "source_view": "vw_dashboard_county_bev_ratio",
+      "x_axis": "county",
+      "y_axis": "bev_ratio",
+      "purpose": "Membandingkan rasio kendaraan BEV antar county."
+    }
+  ],
+  "interactive_filters": [
+    "model_year",
+    "county",
+    "city",
+    "make",
+    "electric_vehicle_type",
+    "charging_infrastructure_level"
+  ],
+  "recommended_tool": "Power BI or Looker Studio",
+  "dashboard_requirements_mapping": {
+    "KPI": "vw_dashboard_kpi",
+    "time_trend": "vw_dashboard_ev_trend_by_year",
+    "distribution": [
+      "vw_dashboard_ev_type_distribution",
+      "vw_dashboard_top_make"
+    ],
+    "comparison": [
+      "vw_dashboard_top_city",
+      "vw_dashboard_charging_infrastructure",
+      "vw_dashboard_county_bev_ratio"
+    ],
+    "interactive_filter": [
+      "model_year",
+      "county",
+      "city",
+      "make",
+      "electric_vehicle_type",
+      "charging_infrastructure_level"
+    ]
+  }
+}

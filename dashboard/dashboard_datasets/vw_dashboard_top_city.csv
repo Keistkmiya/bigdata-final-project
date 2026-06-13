@@ -1,0 +1,1005 @@
+city,county,total_vehicles,avg_electric_range,avg_vehicle_age
+Seattle,King,43876,19.98,3.85
+Bellevue,King,13910,15.61,3.3
+Vancouver,Clark,10635,20.27,3.83
+Redmond,King,9794,15.67,3.37
+Kirkland,King,8151,17.65,3.51
+Sammamish,King,7895,15.29,3.31
+Renton,King,7616,16.71,3.42
+Bothell,Snohomish,7424,13.04,3.17
+Olympia,Thurston,6646,21.15,4.1
+Tacoma,Pierce,6243,21.42,4.06
+Kent,King,4906,15.47,3.45
+Spokane,Spokane,4781,19.62,3.79
+Bellingham,Whatcom,4717,24.92,4.36
+Lynnwood,Snohomish,4675,14.47,3.33
+Everett,Snohomish,4554,18.93,3.83
+Issaquah,King,4216,16.3,3.43
+Snohomish,Snohomish,3373,18.18,3.68
+Mercer Island,King,3241,19.55,3.65
+Woodinville,King,3150,18.93,3.73
+Shoreline,King,3117,21.16,3.97
+Gig Harbor,Pierce,3068,17.82,3.59
+Edmonds,Snohomish,3007,20.02,3.81
+Auburn,King,2870,17.69,3.7
+Tukwila,King,2818,17.3,2.83
+Federal Way,King,2546,16.96,3.6
+Camas,Clark,2533,18.08,3.6
+Maple Valley,King,2501,14.23,3.46
+Marysville,Snohomish,2488,16.68,3.72
+Bainbridge Island,Kitsap,2471,24.1,4.2
+Lake Stevens,Snohomish,2405,15.41,3.58
+Puyallup,Pierce,2380,17.6,3.53
+Bremerton,Kitsap,2266,20.22,3.91
+Port Orchard,Kitsap,2020,19.13,3.82
+Bothell,King,1993,16.92,3.57
+Bonney Lake,Pierce,1821,14.16,3.24
+Richland,Benton,1741,20.85,3.79
+Kennewick,Benton,1679,24.35,4.28
+Lacey,Thurston,1679,17.38,3.66
+Seatac,King,1649,14.88,3.19
+Kenmore,King,1593,19.29,3.67
+Ridgefield,Clark,1547,17.4,3.55
+Burien,King,1456,20.58,3.92
+Snoqualmie,King,1400,14.24,3.27
+Newcastle,King,1394,14.52,3.22
+Monroe,Snohomish,1347,16.87,3.59
+Lakewood,Pierce,1284,19.31,3.83
+Yakima,Yakima,1282,22.09,4.04
+Poulsbo,Kitsap,1228,21.0,4.04
+Mukilteo,Snohomish,1226,16.03,3.51
+Pasco,Franklin,1197,25.09,4.34
+Mill Creek,Snohomish,1165,15.07,3.28
+Spokane Valley,Spokane,1147,20.28,3.86
+North Bend,King,1140,15.79,3.54
+Mount Vernon,Skagit,1132,21.66,4.11
+University Place,Pierce,1108,19.05,3.77
+Covington,King,1076,14.52,3.51
+Tumwater,Thurston,1066,23.69,4.4
+Arlington,Snohomish,1044,19.6,3.9
+Anacortes,Skagit,1040,22.96,4.18
+Battle Ground,Clark,1040,18.97,3.77
+Lake Forest Park,King,1005,22.13,4.01
+Duvall,King,993,18.43,3.69
+South Hill,Pierce,959,17.92,3.63
+Port Townsend,Jefferson,950,27.5,4.73
+Sequim,Clallam,943,24.2,4.35
+Des Moines,King,905,18.56,3.7
+Vashon,King,889,32.55,5.01
+Washougal,Clark,876,20.13,3.86
+Oak Harbor,Island,804,19.9,4.0
+Wenatchee,Chelan,786,21.22,3.77
+Port Angeles,Clallam,762,23.01,4.26
+Spanaway,Pierce,760,20.97,4.02
+Camano Island,Island,752,19.58,3.77
+Mountlake Terrace,Snohomish,736,19.11,3.94
+Stanwood,Snohomish,735,20.18,3.95
+Shelton,Mason,696,20.73,4.06
+Blaine,Whatcom,693,21.7,4.01
+Ferndale,Whatcom,674,21.5,4.11
+Silverdale,Kitsap,656,18.48,3.79
+Graham,Pierce,648,20.55,3.89
+Walla Walla,Walla Walla,632,25.27,4.02
+Moses Lake,Grant,629,21.39,4.08
+Friday Harbor,San Juan,592,32.12,4.99
+Black Diamond,King,589,14.26,3.31
+Lake Tapps,Pierce,584,17.02,3.57
+Longview,Cowlitz,560,21.53,4.16
+Yelm,Thurston,539,19.59,3.89
+Enumclaw,King,532,21.82,4.11
+Carnation,King,526,17.6,3.75
+Ellensburg,Kittitas,504,20.41,4.06
+East Wenatchee,Douglas,498,20.51,3.82
+Edgewood,Pierce,488,17.9,3.8
+Buckley,Pierce,468,16.97,3.44
+West Richland,Benton,467,23.1,4.19
+Medina,King,462,20.05,3.47
+Clyde Hill,King,456,20.9,3.63
+Pullman,Whitman,452,21.42,3.94
+Brush Prairie,Clark,449,21.71,4.03
+Leavenworth,Chelan,448,20.02,3.91
+Burlington,Skagit,442,11.77,3.26
+Auburn,Pierce,421,13.27,3.24
+Kingston,Kitsap,419,21.84,3.89
+Liberty Lake,Spokane,414,14.11,3.09
+Centralia,Lewis,395,25.66,4.07
+Brier,Snohomish,391,20.39,3.86
+Normandy Park,King,384,21.51,3.9
+Cle Elum,Kittitas,375,17.23,3.45
+Eastsound,San Juan,375,37.29,5.61
+Chehalis,Lewis,373,23.69,4.48
+Langley,Island,371,25.97,4.43
+Coupeville,Island,368,24.54,4.05
+Lynden,Whatcom,368,20.34,4.12
+Clinton,Island,367,24.54,4.38
+Sultan,Snohomish,356,15.12,3.56
+Fall City,King,348,21.4,3.84
+Sedro-Woolley,Skagit,328,26.44,4.37
+Woodinville,Snohomish,328,16.61,3.32
+Fife,Pierce,327,18.12,2.91
+Fox Island,Pierce,321,21.66,3.69
+La Center,Clark,318,23.35,4.17
+Kelso,Cowlitz,309,22.47,3.96
+Freeland,Island,299,24.67,4.24
+Aberdeen,Grays Harbor,285,24.65,4.4
+Dupont,Pierce,281,18.37,3.77
+Sumner,Pierce,281,12.27,3.75
+Cheney,Spokane,277,17.95,3.59
+Orting,Pierce,274,23.13,4.04
+Port Ludlow,Jefferson,270,22.6,3.87
+Belfair,Mason,265,22.89,4.08
+Greenacres,Spokane,256,16.48,3.29
+White Salmon,Klickitat,254,19.76,3.78
+Woodland,Cowlitz,250,21.3,3.75
+Chelan,Chelan,249,20.36,3.74
+Steilacoom,Pierce,249,22.87,4.11
+Granite Falls,Snohomish,248,22.79,4.35
+Ocean Shores,Grays Harbor,247,17.66,3.9
+Eatonville,Pierce,233,20.58,3.93
+Fircrest,Pierce,231,15.89,3.72
+Roy,Pierce,220,19.34,3.71
+Colbert,Spokane,214,19.62,3.59
+Kalama,Cowlitz,209,15.22,3.49
+Lopez Island,San Juan,194,27.63,4.66
+Selah,Yakima,193,21.13,3.66
+Yarrow Point,King,193,22.04,3.58
+Rochester,Thurston,189,18.9,4.16
+Joint Base Lewis Mcchord,Pierce,179,16.42,3.66
+Quincy,Grant,179,17.7,3.7
+Bow,Skagit,178,25.52,4.34
+Olalla,Kitsap,175,14.43,3.62
+Parkland,Pierce,168,20.49,4.16
+Winthrop,Okanogan,165,20.15,3.72
+La Conner,Skagit,161,23.86,4.14
+Ravensdale,King,150,20.87,4.0
+Seabeck,Kitsap,149,19.17,3.74
+Tenino,Thurston,148,22.58,4.45
+Lakebay,Pierce,146,23.53,4.49
+Milton,Pierce,142,20.01,4.04
+Gold Bar,Snohomish,140,15.22,4.05
+Allyn,Mason,139,19.17,3.76
+Castle Rock,Cowlitz,139,15.18,3.28
+Montesano,Grays Harbor,138,19.15,3.67
+Benton City,Benton,135,29.74,4.93
+Greenbank,Island,135,22.28,3.96
+Mead,Spokane,133,20.18,3.95
+Ephrata,Grant,132,15.04,3.68
+Woodway,Snohomish,132,23.89,3.73
+Pacific,King,129,17.64,3.83
+Hansville,Kitsap,123,18.67,3.77
+Cashmere,Chelan,119,21.94,4.08
+Prosser,Benton,119,19.08,3.79
+Winlock,Lewis,119,22.68,4.12
+Manson,Chelan,118,18.83,3.67
+College Place,Walla Walla,117,22.6,3.97
+Sunnyside,Yakima,117,20.58,4.06
+Everson,Whatcom,115,26.71,4.47
+Grapeview,Mason,114,19.42,3.87
+Deer Park,Spokane,109,18.27,3.78
+Suquamish,Kitsap,104,29.27,4.53
+Yacolt,Clark,103,14.79,3.6
+Washougal,Skamania,100,19.3,4.12
+Clarkston,Asotin,99,20.06,4.03
+Rainier,Thurston,98,19.61,4.0
+Nine Mile Falls,Stevens,97,25.77,4.28
+Union,Mason,92,11.17,3.48
+Hoquiam,Grays Harbor,91,23.41,4.42
+Point Roberts,Whatcom,91,23.91,4.32
+Port Hadlock,Jefferson,88,25.27,4.22
+Elma,Grays Harbor,87,23.3,4.39
+Medical Lake,Spokane,86,19.64,4.02
+Othello,Adams,86,24.0,4.41
+Hunts Point,King,85,21.54,3.45
+Colville,Stevens,84,18.18,3.67
+Newport,Pend Oreille,82,22.59,4.01
+Nine Mile Falls,Spokane,82,21.65,4.27
+Indianola,Kitsap,81,26.64,4.12
+Veradale,Spokane,81,22.19,3.7
+Chattaroy,Spokane,80,24.28,3.8
+Orondo,Douglas,80,18.45,3.79
+Stevenson,Skamania,80,20.45,4.05
+Anderson Island,Pierce,79,20.11,3.92
+Woodland,Clark,79,18.27,3.85
+Hoodsport,Mason,77,23.49,4.64
+Long Beach,Pacific,71,17.62,3.73
+Twisp,Okanogan,71,22.76,4.04
+Nordland,Jefferson,70,32.33,5.01
+Otis Orchards,Spokane,70,20.1,3.63
+Cathlamet,Wahkiakum,69,26.71,4.75
+Mccleary,Grays Harbor,69,18.87,4.09
+Moxee,Yakima,69,24.32,4.46
+Grandview,Yakima,68,28.38,4.56
+Newman Lake,Spokane,68,20.38,3.94
+Onalaska,Lewis,68,16.76,3.38
+Toledo,Lewis,67,25.07,4.07
+Ronald,Kittitas,64,17.8,3.55
+Sedro Woolley,Whatcom,64,19.08,4.23
+Quilcene,Jefferson,63,20.67,4.44
+Algona,King,62,21.9,4.47
+Lummi Island,Whatcom,62,30.16,4.74
+Olga,San Juan,62,40.18,5.55
+Concrete,Skagit,61,26.15,4.61
+Maple Falls,Whatcom,61,29.56,5.41
+Ocean Park,Pacific,61,25.51,4.51
+Zillah,Yakima,60,21.93,4.0
+Deming,Whatcom,54,21.61,4.41
+Beaux Arts,King,53,26.51,4.6
+Goldendale,Klickitat,52,23.17,3.79
+Raymond,Pacific,52,21.77,4.31
+Tahuya,Mason,52,23.6,4.27
+Westport,Grays Harbor,52,28.12,4.56
+Ruston,Pierce,51,14.73,3.31
+Airway Heights,Spokane,50,17.46,4.02
+Naches,Yakima,48,20.0,2.9
+Preston,King,48,21.23,4.46
+Mattawa,Grant,47,26.21,4.4
+Soap Lake,Grant,47,24.26,5.4
+Surfside,Pacific,47,22.64,3.47
+Royal City,Grant,45,17.42,3.67
+Vaughn,Pierce,45,21.29,3.78
+Chimacum,Jefferson,44,25.82,4.57
+Mossyrock,Lewis,44,27.36,4.43
+Snoqualmie Pass,Kittitas,44,21.45,3.89
+Underwood,Skamania,44,21.23,3.7
+Custer,Whatcom,43,14.79,4.37
+Malaga,Chelan,43,28.79,4.65
+Packwood,Lewis,43,18.63,3.58
+Wapato,Yakima,42,17.67,4.57
+Amboy,Clark,41,26.27,4.34
+Oakville,Grays Harbor,41,23.24,4.88
+Trout Lake,Klickitat,41,22.73,4.17
+Roslyn,Kittitas,40,15.05,3.6
+Chewelah,Stevens,39,16.13,3.31
+Entiat,Chelan,39,29.41,4.97
+Pacific Beach,Grays Harbor,38,23.34,4.08
+Brinnon,Jefferson,37,17.84,4.14
+Elk,Spokane,36,27.36,4.5
+Davenport,Lincoln,35,23.03,3.63
+Kettle Falls,Stevens,35,27.57,4.2
+Omak,Okanogan,35,19.8,3.91
+Silverlake,Cowlitz,35,18.91,3.94
+Centralia,Thurston,34,17.85,3.68
+Enumclaw,Pierce,34,25.38,3.53
+Lyle,Klickitat,34,19.59,3.44
+Toppenish,Yakima,34,38.15,5.82
+Valleyford,Spokane,34,15.79,3.41
+Milton,King,33,24.18,4.21
+Carson,Skamania,32,21.41,4.34
+Easton,Kittitas,32,17.94,4.03
+Longbranch,Pierce,32,23.38,3.97
+Palouse,Whitman,32,21.25,4.06
+Colfax,Whitman,31,19.68,4.55
+Sumas,Whatcom,31,16.55,3.97
+Ritzville,Adams,30,12.0,3.33
+Tonasket,Okanogan,30,33.4,4.5
+Union Gap,Yakima,30,33.27,5.17
+Cosmopolis,Grays Harbor,29,20.28,3.76
+Fairchild Air Force Base,Spokane,29,24.48,3.72
+Snowden,Klickitat,29,25.86,3.9
+Brewster,Okanogan,28,17.32,3.04
+Loon Lake,Stevens,28,22.43,3.71
+Morton,Lewis,28,15.57,3.61
+Oroville,Okanogan,28,19.25,4.21
+Peshastin,Chelan,28,19.71,3.82
+Ariel,Cowlitz,27,18.3,4.04
+Husum,Klickitat,27,29.3,3.89
+Mazama,Okanogan,27,29.07,4.19
+Dayton,Columbia,26,21.23,4.19
+Forks,Clallam,26,24.04,3.77
+Glacier,Whatcom,26,12.38,3.46
+Connell,Franklin,25,26.2,4.4
+Rock Island,Douglas,25,15.04,2.88
+Warden,Grant,25,21.64,3.72
+Tieton,Yakima,24,22.79,4.71
+Deer Park,Stevens,23,21.09,4.17
+Carbonado,Pierce,22,23.64,4.64
+Ilwaco,Pacific,22,19.68,2.77
+Mineral,Lewis,22,23.64,4.27
+Republic,Ferry,22,30.73,4.45
+Burbank,Walla Walla,21,25.38,4.33
+Coulee City,Grant,21,16.67,4.19
+North Bonneville,Skamania,21,31.43,4.24
+San Diego,San Diego,21,14.19,4.43
+Lilliwaup,Mason,20,22.1,3.85
+Shaw Island,San Juan,20,35.9,5.05
+Spangle,Spokane,20,29.05,4.9
+Ashford,Pierce,18,25.5,4.11
+Asotin,Asotin,18,32.44,4.44
+Darrington,Skagit,18,8.89,2.61
+Keyport,Kitsap,18,17.33,3.39
+Naselle,Pacific,18,30.28,3.61
+Dallesport,Klickitat,17,28.06,4.0
+Kettle Falls,Ferry,17,24.53,4.06
+Mabton,Yakima,17,24.88,3.94
+Mesa,Franklin,17,23.82,4.12
+Sedro Woolley,Skagit,17,26.35,4.12
+Touchet,Walla Walla,17,18.35,4.12
+Anacortes,San Juan,16,26.06,4.63
+Colorado Springs,El Paso,16,24.5,4.81
+Ethel,Lewis,16,6.19,3.31
+Othello,Grant,16,18.13,4.31
+Valley,Stevens,16,25.06,4.88
+Elma,Mason,15,18.73,2.67
+Okanogan,Okanogan,15,18.87,4.53
+Silver Creek,Lewis,15,18.93,4.07
+Granger,Yakima,14,19.57,3.36
+Toutle,Cowlitz,14,6.71,2.79
+Ashford,Lewis,13,19.92,4.38
+Grayland,Grays Harbor,13,21.38,4.38
+Las Vegas,Clark,13,18.38,4.23
+Nooksack,Whatcom,13,27.38,4.0
+Outlook,Yakima,13,29.23,4.54
+Rosalia,Whitman,13,30.46,5.69
+Thorp,Kittitas,13,14.15,3.38
+Vader,Lewis,13,11.54,3.15
+Waitsburg,Walla Walla,13,12.62,4.46
+Waterville,Douglas,13,30.77,4.62
+Acme,Whatcom,12,8.08,4.0
+Cinebar,Lewis,12,11.58,4.08
+Clayton,Stevens,12,15.83,3.08
+Curlew,Ferry,12,15.83,3.25
+Curtis,Lewis,12,5.42,3.58
+Darrington,Snohomish,12,26.0,4.67
+Napavine,Lewis,12,23.0,5.67
+North Cove,Pacific,12,18.67,4.5
+Orcas Is,San Juan,12,21.75,4.25
+Randle,Lewis,12,31.0,4.25
+Sequim,Jefferson,12,36.58,5.92
+Skykomish,King,12,26.17,4.0
+South Bend,Pacific,12,17.33,3.58
+Bellingham,Skagit,11,21.82,4.09
+Copalis Beach,Grays Harbor,11,39.45,5.91
+Cusick,Pend Oreille,11,4.82,2.45
+Elk,Pend Oreille,11,9.0,3.18
+Neah Bay,Clallam,11,18.82,3.55
+Rochester,Lewis,11,24.18,3.45
+Bingen,Klickitat,10,12.9,3.0
+Bz Corner,Klickitat,10,30.8,5.3
+Carlton,Okanogan,10,8.0,2.7
+Evans,Stevens,10,21.2,5.2
+Menlo,Pacific,10,14.7,4.1
+Mica,Spokane,10,20.3,3.0
+Orcas,San Juan,10,39.7,5.8
+Unknown,Unknown,10,28.4,5.8
+Virginia Beach,Virginia Beach,10,13.1,3.4
+Addy,Stevens,9,26.67,4.33
+Eltopia,Franklin,9,4.44,3.33
+Glenoma,Lewis,9,18.67,3.67
+Kittitas,Kittitas,9,33.33,4.67
+Lind,Adams,9,14.0,3.33
+San Jose,Santa Clara,9,17.78,4.44
+Seaview,Pacific,9,27.89,5.33
+Alexandria,Alexandria,8,20.0,3.75
+Baring,King,8,30.0,4.5
+Chula Vista,San Diego,8,27.25,3.88
+Naselle,Wahkiakum,8,40.5,4.25
+Oakesdale,Whitman,8,13.13,3.5
+Odessa,Lincoln,8,17.88,4.5
+Pateros,Okanogan,8,12.88,4.13
+Portland,Multnomah,8,4.0,3.5
+Rice,Stevens,8,21.88,4.25
+Skamokawa,Wahkiakum,8,38.63,5.13
+Snoqualmie Pass,King,8,15.0,2.38
+Springfield,Fairfax,8,24.13,4.13
+Tulalip,Snohomish,8,29.13,3.38
+Amanda Park,Grays Harbor,7,7.0,3.29
+Chesapeake,Chesapeake,7,32.0,3.71
+Chinook,Pacific,7,31.0,5.0
+Coulee Dam,Okanogan,7,17.0,5.43
+Cowiche,Yakima,7,19.0,4.14
+Electric City,Grant,7,5.0,3.43
+Grand Coulee,Grant,7,19.57,3.43
+Grays River,Wahkiakum,7,40.57,4.29
+Index,Snohomish,7,19.43,4.0
+Jacksonville,Duval,7,3.0,2.57
+Moclips,Grays Harbor,7,46.86,5.57
+Oceanside,San Diego,7,29.86,5.57
+Oysterville,Pacific,7,11.43,3.0
+Palisades,Douglas,7,11.43,1.86
+Pomeroy,Garfield,7,27.57,5.57
+Pouslbo,Kitsap,7,8.57,3.0
+Sekiu,Clallam,7,32.71,4.57
+South Cle Elum,Kittitas,7,25.43,5.43
+Tokeland,Pacific,7,24.0,3.43
+Uniontown,Whitman,7,17.43,2.14
+Warren,Macomb,7,0.0,0.57
+White Salmon,Skamania,7,16.0,2.86
+Wilbur,Lincoln,7,23.86,3.14
+Alexandria,Fairfax,6,26.67,4.83
+Chelan Falls,Chelan,6,17.0,2.83
+Colton,Whitman,6,18.0,4.17
+Kapowsin,Pierce,6,40.0,5.67
+Mansfield,Douglas,6,5.33,2.67
+Marblemount,Skagit,6,7.0,3.17
+Marlin,Grant,6,9.0,1.67
+Methow,Okanogan,6,3.5,3.0
+Murdock,Klickitat,6,6.83,3.67
+Reardan,Lincoln,6,13.33,3.0
+Reardan,Spokane,6,17.83,4.33
+Salkum,Lewis,6,0.0,3.33
+Scottsdale,Maricopa,6,34.0,7.0
+South Prairie,Pierce,6,27.33,3.83
+Tampa,Hillsborough,6,20.5,5.5
+Washington,District of Columbia,6,18.67,4.67
+Bay Center,Pacific,5,21.0,4.6
+Bickleton,Klickitat,5,7.6,3.4
+Bridgeport Bar,Douglas,5,32.0,4.2
+Edwall,Spokane,5,30.4,6.0
+Grand Coulee,Lincoln,5,43.2,6.8
+Harrah,Yakima,5,27.0,5.2
+Klickitat,Klickitat,5,7.4,4.0
+Los Angeles,Los Angeles,5,19.8,5.2
+Nahcotta,Pacific,5,28.0,4.8
+Othello,Franklin,5,20.2,5.0
+Pe Ell,Lewis,5,35.8,5.4
+Port Gamble,Kitsap,5,28.6,6.8
+Prescott,Walla Walla,5,12.2,3.0
+Seven Bays,Lincoln,5,19.8,5.2
+Springdale,Stevens,5,30.2,5.6
+Taholah,Grays Harbor,5,20.0,5.2
+Waldron,San Juan,5,78.6,9.0
+Wilkeson,Pierce,5,12.6,5.0
+Alameda,Alameda,4,5.25,3.5
+Bingen,Skamania,4,29.5,6.25
+Bridgeport,Douglas,4,0.0,2.0
+Centerville,Klickitat,4,45.0,6.75
+Clallam Bay,Clallam,4,49.25,4.5
+Clearlake,Skagit,4,24.75,5.0
+Deer Meadows,Lincoln,4,33.25,4.75
+Elbe,Pierce,4,0.0,3.75
+Endicott,Whitman,4,16.25,3.25
+Fort Leavenworth,Leavenworth,4,16.0,1.25
+Gaithersburg,Montgomery,4,21.0,6.25
+Garfield,Whitman,4,10.5,2.75
+Gig Harbor,Kitsap,4,20.0,3.5
+Glenwood,Klickitat,4,25.25,5.25
+Hanford,Kings,4,9.25,2.25
+Inchelium,Ferry,4,40.0,5.25
+Ione,Pend Oreille,4,17.0,3.5
+Lebam,Pacific,4,0.0,2.5
+Lincoln,Lincoln,4,15.0,4.75
+Orlando,Orange,4,0.0,2.75
+Quinault,Grays Harbor,4,34.0,6.25
+Rockford,Spokane,4,24.75,6.25
+Rosburg,Wahkiakum,4,4.25,4.0
+San Antonio,Bexar,4,0.0,3.5
+San Francisco,San Francisco,4,5.5,4.5
+St John,Whitman,4,17.0,4.5
+Upper Marlboro,Prince George's,4,21.5,6.75
+Usk,Pend Oreille,4,5.25,2.0
+Waldorf,Charles,4,5.25,3.25
+Wellpinit,Stevens,4,24.75,3.75
+Willapa,Pacific,4,5.25,1.5
+Wrch,Benton,4,0.0,1.75
+Arlington,Arlington,3,0.0,4.0
+Augusta,Richmond,3,23.33,5.0
+Bucoda,Thurston,3,0.0,2.33
+Clayton,Spokane,3,71.0,8.67
+Columbus,Muscogee,3,11.67,3.33
+Conconully,Okanogan,3,26.0,5.33
+Cougar,Cowlitz,3,4.67,4.33
+Coulee Dam,Douglas,3,7.0,4.0
+Creston,Lincoln,3,14.0,2.67
+Crestview,Okaloosa,3,31.33,7.0
+Edwall,Lincoln,3,7.0,4.0
+El Paso,El Paso,3,23.67,4.33
+Fairfield,Spokane,3,39.33,7.67
+Ford,Stevens,3,11.67,5.33
+Fort George G Meade,Anne Arundel,3,19.67,1.33
+Frances,Pacific,3,26.67,4.0
+Gold Bar,King,3,33.67,3.33
+Grandview,Benton,3,26.67,5.67
+Great Lakes,Lake,3,0.0,3.0
+Harrington,Lincoln,3,25.0,6.0
+Herndon,Fairfax,3,8.67,4.67
+High Prairie,Klickitat,3,0.0,2.0
+Houston,Harris,3,37.67,3.33
+Joint Base Mdl,Burlington,3,29.0,3.67
+Lake Forest,Orange,3,26.67,3.67
+Lake Oswego,Clackamas,3,7.0,1.67
+Latah,Spokane,3,80.0,9.0
+Libertyville,Lake,3,0.0,1.0
+Malden,Whitman,3,19.67,4.33
+Malott,Okanogan,3,34.33,4.33
+Mountain View,Santa Clara,3,0.0,2.67
+New York,New York,3,26.67,5.0
+Norfolk,Norfolk,3,0.0,3.0
+North Las Vegas,Clark,3,0.0,2.67
+Pacific,Pierce,3,26.67,4.67
+Portland,Washington,3,17.67,4.33
+Portsmouth,Portsmouth,3,19.33,5.67
+Riverside,Okanogan,3,7.0,2.67
+San Juan Is,San Juan,3,26.67,4.67
+Sprague,Lincoln,3,12.67,4.33
+Suffolk,Suffolk,3,31.33,6.67
+Tekoa,Whitman,3,53.33,6.67
+Wahkiacus,Klickitat,3,51.67,7.0
+Abingdon,Harford,2,0.0,3.0
+Albuquerque,Bernalillo,2,61.0,4.5
+Amboy,Cowlitz,2,0.0,1.5
+Annapolis,Anne Arundel,2,0.0,2.0
+Artondale,Pierce,2,0.0,2.5
+Austin,Travis,2,0.0,2.5
+Baltimore,Baltimore,2,40.0,5.5
+Beaver,Clallam,2,59.0,5.0
+Belfair,Kitsap,2,12.5,4.5
+Belleville,St. Clair,2,19.5,3.5
+Bellevue,Sarpy,2,21.0,2.5
+Brooklyn,Kings,2,16.0,3.0
+Buena,Yakima,2,0.0,3.5
+Burke,Fairfax,2,40.0,5.0
+California,St. Mary's,2,10.5,1.5
+California City,Kern,2,0.0,5.0
+Camarillo,Ventura,2,36.5,6.0
+Carbondale,Garfield,2,0.0,1.5
+Carthage,Moore,2,0.0,4.0
+Chelan,Okanogan,2,77.5,8.5
+Chester,Chesterfield,2,50.5,5.0
+Cheyenne,Laramie,2,21.0,3.0
+Chicago,Cook,2,40.0,6.0
+Copalis Crossing,Grays Harbor,2,80.0,8.0
+Coronado,San Diego,2,0.0,3.5
+Decatur Is,San Juan,2,37.0,2.0
+Deer Harbor,San Juan,2,40.0,6.0
+Denver,Denver,2,0.0,3.5
+Deridder,Beauregard,2,0.0,2.0
+Elmer City,Okanogan,2,0.0,3.0
+Englewood,Arapahoe,2,11.0,3.5
+Epping,Rockingham,2,0.0,2.0
+Falls Church,Fairfax,2,40.0,4.0
+Farmington,Whitman,2,37.0,5.5
+Fayetteville,Cumberland,2,40.0,4.5
+Fort Irwin,San Bernardino,2,0.0,3.0
+Fort Lauderdale,Broward,2,0.0,3.0
+Fort Wayne,Allen,2,56.5,8.5
+Frederick,Frederick,2,16.0,2.5
+Galvin,Lewis,2,40.0,4.0
+Grand Coulee,Douglas,2,23.0,2.5
+Hamilton,Skagit,2,0.0,2.5
+Harrison,Hudson,2,0.0,4.0
+Hartline,Grant,2,10.5,3.0
+Hatton,Adams,2,40.0,5.0
+Hunters,Stevens,2,37.0,3.0
+Huntington Beach,Orange,2,40.0,6.5
+Jbsa Ft Sam Houston,Bexar,2,32.0,3.5
+Jbsa Lackland,Bexar,2,0.0,2.0
+Lacrosse,Whitman,2,16.0,1.5
+Lake Ozark,Miller,2,0.0,2.0
+Las Cruces,Doña Ana,2,55.0,5.5
+Leander,Travis,2,80.0,8.0
+Louisville,Jefferson,2,13.0,1.5
+Lyman,Skagit,2,40.0,5.5
+Manassas,Manassas,2,9.0,5.0
+Martha Lake,Snohomish,2,27.0,1.5
+McChord AFB,Pierce,2,14.5,4.5
+McCleary,Grays Harbor,2,0.0,3.5
+McCleary,Mason,2,0.0,1.5
+Mckenna,Pierce,2,0.0,0.5
+Memphis,Shelby,2,23.0,4.5
+Menifee,Riverside,2,10.5,4.0
+Metaline,Pend Oreille,2,42.5,1.0
+Mill Valley,Marin,2,0.0,3.5
+Milwaukee,Milwaukee,2,12.5,3.0
+Minneapolis,Hennepin,2,22.5,5.0
+Moncks Corner,Berkeley,2,31.5,2.0
+Monitor,Chelan,2,0.0,1.5
+Montgomery,Montgomery,2,0.0,4.5
+Murrieta,Riverside,2,40.0,4.0
+Nespelem,Okanogan,2,40.0,5.0
+Newport,Newport,2,12.5,5.0
+O Fallon,St. Charles,2,10.5,2.0
+Oakville,Thurston,2,9.5,6.5
+Olympia,Mason,2,40.0,4.0
+Orange Park,Clay,2,12.5,4.0
+Pacifica,San Mateo,2,0.0,3.5
+Parker,Yakima,2,12.5,3.5
+Pasadena,Anne Arundel,2,0.0,3.0
+Pasc,Franklin,2,61.0,5.0
+Phoenix,Maricopa,2,0.0,4.5
+Pittsburgh,Allegheny,2,20.0,2.0
+Port Hueneme,Ventura,2,16.0,4.0
+Prattville,Autauga,2,19.5,4.0
+Reno,Washoe,2,0.0,2.0
+Rich,Benton,2,0.0,1.5
+Riverside,Riverside,2,40.0,5.5
+Roosevelt,Klickitat,2,23.5,7.0
+Rosalia,Spokane,2,0.0,2.0
+Roseville,Placer,2,40.0,5.0
+Ryderwood,Cowlitz,2,26.5,5.5
+Santa Clara,Santa Clara,2,5.0,4.0
+Sarasota,Sarasota,2,40.0,5.0
+Seaside,Monterey,2,12.5,7.0
+Severna Park,Anne Arundel,2,40.0,5.0
+Shoreline,Snohomish,2,40.0,5.0
+Silver Lake,Cowlitz,2,0.0,3.5
+Smith Creek,Pacific,2,0.0,2.0
+Stafford,Stafford,2,0.0,3.5
+Stanwood,Skagit,2,0.0,1.0
+Stateline,Douglas,2,10.5,2.0
+Toano,James City,2,0.0,3.0
+Tumtum,Stevens,2,0.0,2.5
+Vacaville,Solano,2,0.0,2.5
+Vantage,Kittitas,2,0.0,3.0
+Vienna,Fairfax,2,33.5,4.0
+Walla Walla Co,Walla Walla,2,31.0,4.5
+Watertown,Jefferson,2,25.0,7.0
+White Swan,Yakima,2,22.0,9.5
+Winchester,Riverside,2,21.0,3.0
+Wishram,Klickitat,2,40.0,5.5
+Yorba Linda,Orange,2,0.0,0.0
+Aberdeen,Moore,1,0.0,3.0
+Aberdeen Proving Ground,Harford,1,0.0,5.0
+Alabaster,Shelby,1,80.0,9.0
+Albion,Whitman,1,0.0,4.0
+Alderdale,Klickitat,1,0.0,1.0
+Aliso Viejo,Orange,1,30.0,3.0
+Almira,Grant,1,0.0,2.0
+Almira,Lincoln,1,80.0,7.0
+Anaheim,Orange,1,0.0,2.0
+Anchorage,Anchorage,1,14.0,10.0
+Ann Arbor,Washtenaw,1,80.0,7.0
+Annandale,Fairfax,1,0.0,2.0
+Apache Junction,Pinal,1,32.0,6.0
+Apex,Chatham,1,53.0,9.0
+Appleton,Klickitat,1,39.0,3.0
+Arcadia,Los Angeles,1,80.0,7.0
+Ardenvoir,Chelan,1,0.0,2.0
+Arlington,Shelby,1,0.0,2.0
+Arnold,Anne Arundel,1,0.0,2.0
+Arroyo Grande,San Luis Obispo,1,42.0,2.0
+Asheville,Buncombe,1,0.0,4.0
+Atlanta,DeKalb,1,0.0,3.0
+Auburn,Placer,1,0.0,4.0
+Austin,Williamson,1,80.0,7.0
+Ballwin,St. Louis,1,42.0,4.0
+Barboursville,Orange,1,80.0,10.0
+Barksdale Afb,Bossier,1,0.0,2.0
+Barstow,San Bernardino,1,32.0,2.0
+Bay Point,Contra Costa,1,0.0,3.0
+Baytown,Harris,1,21.0,9.0
+Beale Afb,Yuba,1,0.0,3.0
+Beavercreek,Greene,1,0.0,4.0
+Bella Vista,Benton,1,0.0,4.0
+Belle Fourche,Butte,1,0.0,3.0
+Belton,Bell,1,0.0,4.0
+Bend,Deschutes,1,0.0,3.0
+Benge,Adams,1,32.0,1.0
+Benicia,Solano,1,0.0,4.0
+Bentonville,Benton,1,80.0,7.0
+Berkeley,Alameda,1,0.0,5.0
+Bessemer,Jefferson,1,80.0,6.0
+Bethesda,Montgomery,1,0.0,3.0
+Biloxi,Harrison,1,0.0,4.0
+Blythe,Riverside,1,0.0,3.0
+Bnco,Benton,1,0.0,5.0
+Boca Raton,Palm Beach,1,80.0,6.0
+Boise,Ada,1,0.0,3.0
+Bowie,Prince George's,1,0.0,2.0
+Bradenton,Manatee,1,0.0,2.0
+Brambleton,Loudoun,1,0.0,2.0
+Brentwood,Williamson,1,23.0,3.0
+Brewer,Penobscot,1,6.0,10.0
+Brewster,Barnstable,1,80.0,7.0
+Bristol,Hartford,1,0.0,4.0
+Buckeye,Maricopa,1,0.0,2.0
+Buena Park,Orange,1,19.0,10.0
+Buffalo Grove,Lake,1,0.0,5.0
+Bunnlevel,Harnett,1,0.0,5.0
+Burlington,Middlesex,1,0.0,3.0
+Calabasas,Los Angeles,1,80.0,10.0
+Campbell,Santa Clara,1,0.0,2.0
+Canton,Stark,1,35.0,10.0
+Carrollton,Dallas,1,0.0,2.0
+Cary,Wake,1,0.0,5.0
+Castle Rock,Douglas,1,21.0,3.0
+Cathedral City,Riverside,1,0.0,5.0
+Centre Hall,Centre,1,80.0,6.0
+Chantilly,Loudoun,1,32.0,5.0
+Charlottesville,Albemarle,1,0.0,2.0
+Chesterfield,St. Louis,1,14.0,8.0
+Chestnut Hill,Norfolk,1,0.0,2.0
+Cincinnati,Hamilton,1,0.0,3.0
+Clackamas,Clackamas,1,0.0,4.0
+Cleveland,Cuyahoga,1,0.0,2.0
+Coeur D Alene,Kootenai,1,75.0,10.0
+Columbia,Richland,1,47.0,8.0
+Converse,Bexar,1,42.0,5.0
+Conway,Skagit,1,80.0,7.0
+Coral Gables,Miami-Dade,1,0.0,3.0
+Coral Springs,Broward,1,0.0,3.0
+Corpus Christi,Nueces,1,0.0,3.0
+Corvallis,Benton,1,80.0,10.0
+Coulee City,Douglas,1,0.0,4.0
+Crofton,Anne Arundel,1,25.0,3.0
+Culver City,Los Angeles,1,42.0,4.0
+Cumming,Forsyth,1,0.0,3.0
+Cupertino,Santa Clara,1,0.0,4.0
+Cypress,Orange,1,80.0,6.0
+Dallas,Dallas,1,0.0,4.0
+Danville,Ferry,1,80.0,8.0
+Dayton,Montgomery,1,39.0,2.0
+Dededo,Guam,1,26.0,2.0
+Deer Park,Pend Oreille,1,33.0,0.0
+Des Plaines,Cook,1,0.0,1.0
+Desert Hot Springs,Riverside,1,53.0,9.0
+Dixie,Walla Walla,1,0.0,2.0
+Dothan,Houston,1,38.0,10.0
+Doty,Lewis,1,80.0,6.0
+Downey,Los Angeles,1,19.0,10.0
+Dryden,Chelan,1,0.0,3.0
+Dublin,Alameda,1,0.0,3.0
+Duluth,Gwinnett,1,0.0,3.0
+Dumfries,Prince William,1,38.0,10.0
+Edgewater,Anne Arundel,1,80.0,9.0
+Edwards,Kern,1,80.0,9.0
+Egg Harbor Township,Atlantic,1,0.0,3.0
+El Cajon,San Diego,1,0.0,5.0
+Elk Grove,Sacramento,1,0.0,3.0
+Elkhorn,Douglas,1,0.0,3.0
+Ellicott City,Howard,1,18.0,4.0
+Ephrata,Douglas,1,32.0,2.0
+Escondido,San Diego,1,0.0,2.0
+Evans,Columbia,1,0.0,3.0
+Fairview,Multnomah,1,16.0,8.0
+Fallbrook,San Diego,1,0.0,5.0
+Fallon,Churchill,1,32.0,3.0
+Feasterville Trevose,Bucks,1,0.0,2.0
+Feeding Hills,Hampden,1,0.0,1.0
+Ford,Lincoln,1,80.0,7.0
+Forks,Jefferson,1,0.0,0.0
+Fort Belvoir,Fairfax,1,0.0,3.0
+Fort Bragg,Cumberland,1,80.0,6.0
+Fort Cavazos,Bell,1,41.0,2.0
+Fort Cavazos,Coryell,1,0.0,1.0
+Fort Drum,Jefferson,1,32.0,7.0
+Fort Hood,Bell,1,0.0,2.0
+Fort Hood,Coryell,1,80.0,10.0
+Fort Knox,Meade,1,0.0,2.0
+Fort Leonard Wood,Pulaski,1,0.0,3.0
+Fort Novosel,Dale,1,0.0,3.0
+Fort Washington,Prince George's,1,0.0,3.0
+Fountain Hills,Maricopa,1,0.0,1.0
+Fredericksburg,Stafford,1,80.0,7.0
+Fruitland,Stevens,1,0.0,5.0
+Gainesville,Alachua,1,34.0,3.0
+Gales Ferry,New London,1,0.0,5.0
+Galivants Ferry,Horry,1,42.0,2.0
+Gansevoort,Saratoga,1,0.0,1.0
+Garden Grove,Orange,1,0.0,1.0
+Gardiner,Jefferson,1,80.0,6.0
+Geneva,Kane,1,25.0,4.0
+Germantown,Montgomery,1,0.0,4.0
+Gifford,Stevens,1,38.0,3.0
+Goose Creek,Berkeley,1,0.0,2.0
+Goshen,Oldham,1,33.0,8.0
+Grayland,Pacific,1,0.0,4.0
+Great Neck,Nassau,1,0.0,0.0
+Green Bay,Brown,1,80.0,7.0
+Greene,Kent,1,0.0,2.0
+Greenfield Center,Saratoga,1,80.0,10.0
+Greenwich,Fairfield,1,0.0,3.0
+Greenwood Village,Arapahoe,1,80.0,10.0
+Gresham,Multnomah,1,0.0,2.0
+Grovetown,Columbia,1,42.0,5.0
+Guerneville,Sonoma,1,21.0,3.0
+Gunpowder,Harford,1,0.0,2.0
+Hampton,Hampton,1,0.0,5.0
+Hanahan,Berkeley,1,0.0,3.0
+Hanover,Anne Arundel,1,0.0,3.0
+Hanscom Afb,Middlesex,1,42.0,4.0
+Havre De Grace,Harford,1,0.0,3.0
+Hawthorne,Los Angeles,1,18.0,5.0
+Haymarket,Prince William,1,26.0,2.0
+Helendale,San Bernardino,1,0.0,2.0
+Henderson,Clark,1,0.0,2.0
+Henrico,Goochland,1,0.0,3.0
+Hialeah,Miami-Dade,1,0.0,3.0
+Hidden Hills,Los Angeles,1,14.0,9.0
+Hillsboro,Washington,1,0.0,3.0
+Holly Springs,Wake,1,0.0,3.0
+Hudson,St. Croix,1,0.0,4.0
+Huntington Station,Suffolk,1,42.0,2.0
+Hyde Park,Suffolk,1,80.0,7.0
+Incorporated,Pierce,1,0.0,2.0
+Irvine,Orange,1,0.0,1.0
+Jacksonville,Onslow,1,0.0,5.0
+Jacksonville Beach,Duval,1,0.0,4.0
+Kahlotus,Franklin,1,0.0,5.0
+Kansas City,Clay,1,0.0,4.0
+Kansas City,Platte,1,18.0,5.0
+Kihei,Maui,1,80.0,8.0
+Killeen,Bell,1,0.0,3.0
+Kissimmee,Osceola,1,0.0,3.0
+La Jolla,San Diego,1,0.0,2.0
+Ladera Ranch,Orange,1,0.0,3.0
+Laguna Hills,Orange,1,0.0,4.0
+Laguna Niguel,Orange,1,80.0,10.0
+Lake Zurich,Lake,1,0.0,2.0
+Lakeside,San Diego,1,32.0,3.0
+Lakeview,Grant,1,25.0,3.0
+Lamont,Whitman,1,25.0,9.0
+Lansing,Leavenworth,1,21.0,1.0
+Laredo,Webb,1,80.0,8.0
+Larkspur,Marin,1,0.0,3.0
+Lathrop,San Joaquin,1,0.0,2.0
+Laurel,Howard,1,80.0,8.0
+Laurier,Ferry,1,80.0,7.0
+Laveen,Maricopa,1,0.0,2.0
+League City,Galveston,1,0.0,4.0
+Lemoore,Kings,1,0.0,2.0
+Lewiston,Niagara,1,18.0,5.0
+Lexington,Fayette,1,0.0,1.0
+Lexington Park,St. Mary's,1,0.0,3.0
+Lisle,DuPage,1,0.0,3.0
+Liverpool,Onondaga,1,0.0,2.0
+Lomita,Los Angeles,1,29.0,7.0
+Longmont,Weld,1,0.0,4.0
+Lopez Is,San Juan,1,80.0,10.0
+Lorton,Fairfax,1,21.0,2.0
+Lumber Bridge,Hoke,1,0.0,1.0
+Madison,Madison,1,0.0,3.0
+Malo,Ferry,1,80.0,8.0
+Manassas,Prince William,1,0.0,3.0
+Manhattan,Pottawatomie,1,0.0,2.0
+Maricopa,Pinal,1,0.0,3.0
+Marina,Monterey,1,30.0,3.0
+Maryhill,Klickitat,1,42.0,5.0
+Matlock,Mason,1,0.0,3.0
+Mc Lean,Fairfax,1,21.0,2.0
+Medina,Medina,1,0.0,4.0
+Melbourne,Brevard,1,0.0,3.0
+Meridian,Ada,1,22.0,8.0
+Middleburg,Clay,1,80.0,10.0
+Middletown,Frederick,1,37.0,2.0
+Middletown,Newport,1,22.0,8.0
+Milpitas,Santa Clara,1,0.0,3.0
+Milton Freewater,Umatilla,1,31.0,4.0
+Minneapolis,Anoka,1,25.0,4.0
+Miramar,Broward,1,0.0,0.0
+Monrovia,Los Angeles,1,0.0,3.0
+Montclair,Essex,1,35.0,2.0
+Monterey,Monterey,1,0.0,1.0
+Montrose,Lee,1,80.0,7.0
+Monument,El Paso,1,0.0,4.0
+Moreno Valley,Riverside,1,0.0,5.0
+Moscow,Latah,1,17.0,5.0
+Moyock,Currituck,1,0.0,5.0
+Mulino,Clackamas,1,0.0,3.0
+Nashville,Davidson,1,0.0,3.0
+National City,San Diego,1,0.0,1.0
+Nemah,Pacific,1,0.0,4.0
+Neptune Beach,Duval,1,0.0,3.0
+Newark,Alameda,1,0.0,3.0
+Newtown,Bucks,1,35.0,4.0
+Niceville,Okaloosa,1,42.0,4.0
+Norman,Cleveland,1,34.0,2.0
+North Charleston,Dorchester,1,0.0,2.0
+Northport,Stevens,1,0.0,3.0
+Northwestern Lake,Klickitat,1,0.0,2.0
+Norwich,New London,1,13.0,10.0
+Novato,Marin,1,14.0,9.0
+Oakdale,Allegheny,1,0.0,2.0
+Oakton,Fairfax,1,0.0,3.0
+Okatie,Beaufort,1,80.0,10.0
+Old Lyme,New London,1,38.0,10.0
+Onawa,Monona,1,80.0,6.0
+Owings,Calvert,1,32.0,5.0
+Oxnard,Ventura,1,0.0,4.0
+Pacific Grove,Monterey,1,25.0,4.0
+Pahrump,Nye,1,0.0,2.0
+Paia,Maui,1,0.0,4.0
+Palm Springs,Riverside,1,0.0,2.0
+Palo Alto,Santa Clara,1,0.0,5.0
+Papillion,Sarpy,1,0.0,1.0
+Paterson,Benton,1,0.0,3.0
+Pensacola,Escambia,1,0.0,3.0
+Piedmont,Alameda,1,0.0,2.0
+Pikeville,Wayne,1,0.0,2.0
+Plano,Collin,1,37.0,2.0
+Pocatello,Bannock,1,80.0,6.0
+Ponte Vedra,St. Johns,1,80.0,6.0
+Port Saint Lucie,St. Lucie,1,25.0,6.0
+Portland,Clackamas,1,0.0,2.0
+Portsmouth,Newport,1,80.0,9.0
+Portsmouth,Rockingham,1,0.0,2.0
+Post Falls,Kootenai,1,0.0,3.0
+Prince George,Prince George,1,21.0,2.0
+Princeton,Collin,1,0.0,5.0
+Pros,Benton,1,0.0,3.0
+Prosser,Klickitat,1,0.0,2.0
+Prosser,Yakima,1,0.0,2.0
+Providence,Providence,1,80.0,10.0
+Quincy,Douglas,1,80.0,5.0
+Raeford,Hoke,1,0.0,3.0
+Ramona,San Diego,1,0.0,3.0
+Rancho Cordova,Sacramento,1,13.0,8.0
+Rancho Santa Margarita,Orange,1,0.0,3.0
+Redwood City,San Mateo,1,0.0,3.0
+Rineyville,Hardin,1,0.0,4.0
+Rio Rico,Santa Cruz,1,0.0,4.0
+Rio Verde,Maricopa,1,0.0,3.0
+Rochester,Beaver,1,0.0,3.0
+Rockingham,Rockingham,1,0.0,4.0
+Rockledge,Brevard,1,42.0,5.0
+Rockport,Skagit,1,80.0,6.0
+Rockwall,Rockwall,1,0.0,1.0
+Roseburg,Douglas,1,0.0,3.0
+Sacramento,Sacramento,1,0.0,4.0
+Sahuarita,Pima,1,0.0,2.0
+Saint George,Washington,1,80.0,8.0
+Saint Jacob,Madison,1,80.0,8.0
+Saint Johns,St. Johns,1,0.0,4.0
+Saint Louis,St. Louis,1,0.0,1.0
+Saint Marys,Camden,1,0.0,3.0
+Salem,Polk,1,42.0,4.0
+Salt Lake City,Salt Lake,1,21.0,3.0
+San Angelo,Tom Green,1,0.0,3.0
+San Antonio,Medina,1,0.0,4.0
+San Bruno,San Mateo,1,0.0,3.0
+San Marcos,San Diego,1,0.0,3.0
+Sanford,Harnett,1,0.0,3.0
+Saratoga,Santa Clara,1,80.0,6.0
+Saratoga Springs,Saratoga,1,42.0,3.0
+Satsop,Grays Harbor,1,0.0,1.0
+Scott Air Force Base,St. Clair,1,32.0,5.0
+Seaside,Clatsop,1,0.0,2.0
+Sedona,Yavapai,1,0.0,1.0
+Sherman Oaks,Los Angeles,1,0.0,3.0
+Shreveport,Caddo,1,0.0,2.0
+Skokie,Cook,1,0.0,5.0
+Southlake,Tarrant,1,80.0,7.0
+Sparks,Washoe,1,0.0,3.0
+Spring Hill,Hernando,1,0.0,2.0
+Stanhope,Sussex,1,80.0,10.0
+Startup,Snohomish,1,0.0,3.0
+Sterling,Loudoun,1,80.0,10.0
+Stratford,Grant,1,0.0,4.0
+Streamwood,Cook,1,21.0,2.0
+Summersville,Texas,1,80.0,8.0
+Summerville,Berkeley,1,21.0,3.0
+Sun Valley,Blaine,1,0.0,1.0
+Surprise,Maricopa,1,0.0,2.0
+Tehachapi,Kern,1,0.0,2.0
+Temecula,Riverside,1,42.0,5.0
+Tempe,Maricopa,1,0.0,3.0
+Temple,Bell,1,21.0,3.0
+Terrytown,Jefferson,1,80.0,8.0
+Thousand Oaks,Ventura,1,80.0,7.0
+Timnath,Larimer,1,80.0,8.0
+Tomah,Monroe,1,21.0,2.0
+Torrance,Los Angeles,1,0.0,4.0
+Trabuco Canyon,Orange,1,0.0,3.0
+Tracy,San Joaquin,1,25.0,9.0
+Troutdale,Multnomah,1,0.0,2.0
+Tucson,Pima,1,0.0,4.0
+Turlock,Stanislaus,1,0.0,2.0
+Tustin,Orange,1,25.0,5.0
+Vallejo,Solano,1,80.0,10.0
+Vass,Moore,1,0.0,3.0
+Verona,Dane,1,0.0,4.0
+Ville Platte,St. Landry,1,0.0,2.0
+Waban,Middlesex,1,0.0,3.0
+Waltham,Middlesex,1,29.0,6.0
+Warner Robins,Houston,1,0.0,4.0
+Warrensburg,Johnson,1,0.0,3.0
+Warwick,Kent,1,0.0,2.0
+Washtucna,Adams,1,0.0,3.0
+Waverly,Spokane,1,0.0,0.0
+Waxahachie,Ellis,1,0.0,2.0
+Waynesboro,Franklin,1,19.0,10.0
+Waynesville,Pulaski,1,80.0,6.0
+Wesley Chapel,Pasco,1,0.0,2.0
+West Columbia,Lexington,1,80.0,6.0
+West Hills,Los Angeles,1,21.0,2.0
+West Point,Orange,1,42.0,4.0
+Westminster,Carroll,1,19.0,10.0
+Wildomar,Riverside,1,80.0,8.0
+Williamsburg,James City,1,32.0,3.0
+Windham,Cumberland,1,28.0,3.0
+Windsor,Weld,1,0.0,4.0
+Winter Park,Orange,1,0.0,2.0
+Woburn,Middlesex,1,0.0,4.0
+Woodbridge,Prince William,1,0.0,5.0
+Yakima,Kittitas,1,0.0,1.0
+Yorktown,York,1,0.0,2.0
+Yuma,Yuma,1,80.0,8.0
